@@ -36,6 +36,7 @@ h1,h2,h3{font-family:'DM Sans',Arial,sans-serif;letter-spacing:-0.015em;line-hei
 .ust-yazi{display:inline-block;font-size:14px;color:#E9A23B;font-weight:600;letter-spacing:.02em;margin-bottom:16px}
 .kahraman h1{font-size:clamp(2rem,4.4vw,3.1rem);margin-bottom:18px}
 .kahraman p.alt{font-size:19px;color:#DDE1E8;margin:0 0 28px;max-width:34rem}
+.izle{display:inline-flex;align-items:center;gap:8px;color:#F7F6F2;font-weight:600;text-decoration:none;padding:10px 6px}.izle:hover{text-decoration:underline}.izle svg{flex:none}
 .dugmeler{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 .btn{display:inline-block;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:12px;font-size:17px}
 .btn.ana{background:#E9A23B;color:#14213D}.btn.ana:hover{background:#F0B455;color:#14213D}
@@ -84,7 +85,7 @@ footer p{margin:0;max-width:34rem}
 @media (max-width:600px){.sektorler{grid-template-columns:1fr}.ust nav a.ic-bag{display:none}}
 @media (max-width:860px){.kahraman .ic,.kurum{grid-template-columns:1fr}.adimlar{grid-template-columns:1fr}.kahraman{padding-top:24px}}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Ketum", "url": "https://ketum.com.tr/", "logo": "https://ketum.com.tr/logo.png", "email": "ketumveri@hotmail.com"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Ketum", "url": "https://ketum.com.tr/", "inLanguage": "tr"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Ketum", "url": "https://ketum.com.tr/", "logo": "https://ketum.com.tr/logo.png", "email": "ketumveri@hotmail.com"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Ketum", "url": "https://ketum.com.tr/", "inLanguage": "tr"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "60 saniyede Ketum", "description": "Ketum, belgedeki adları, T.C. kimlik numaralarını, IBAN ve telefonları bilgisayarınızda etiketlerle maskeler; yapay zekâdan gelen cevabı gerçek değerlere geri çevirir. Videodaki bütün bilgiler uydurmadır.", "thumbnailUrl": "https://ketum.com.tr/medya/ketum_tanitim.jpg", "contentUrl": "https://ketum.com.tr/medya/ketum_tanitim.mp4", "uploadDate": "2026-11-29T23:59:00+03:00", "duration": "PT1M", "inLanguage": "tr"}</script>
 </head>
 <body>
 
@@ -104,6 +105,7 @@ footer p{margin:0;max-width:34rem}
 <div class="dugmeler">
 <a class="btn ana" href="indir/">İndir</a>
 <a class="btn ikinci" href="mailto:ketumveri@hotmail.com?subject=Ketum%2014%20g%C3%BCnl%C3%BCk%20deneme">14 gün ücretsiz deneyin</a>
+<a class="izle" href="#tanitim"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="none" stroke="#E9A23B" stroke-width="2"/><path d="M10 8l6 4-6 4z" fill="#E9A23B"/></svg>60 saniyelik videoyu izleyin</a>
 </div>
 <p class="kucuk">Windows 10 ve 11 · İnternete bağlanmaz · Deneme anahtarı e-postayla gönderilir</p>
 </div>
@@ -118,7 +120,7 @@ footer p{margin:0;max-width:34rem}
 <section class="bolum" id="nasil"><div class="ic">
 <h2>Üç adımda</h2>
 <p class="giris">Kurulum iki dakika sürer. Hesap açmanız, bir yere dosya yüklemeniz gerekmez.</p>
-<figure class="video">
+<figure class="video" id="tanitim">
 <video controls preload="none" playsinline poster="medya/ketum_tanitim.jpg" width="1920" height="1080" aria-label="Ketum tanıtım videosu, 60 saniye">
 <source src="medya/ketum_tanitim.mp4" type="video/mp4">
 </video>
@@ -203,5 +205,6 @@ footer p{margin:0;max-width:34rem}
 </div></footer>
 
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d4f85b3ae92f4b23bec7610f5724673a"}'></script><!-- End Cloudflare Web Analytics -->
+<script>document.querySelector('a.izle').addEventListener('click',function(){var v=document.querySelector('#tanitim video');if(v){v.play().catch(function(){});}});</script>
 </body>
 </html>
