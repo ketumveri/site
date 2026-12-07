@@ -64,8 +64,12 @@ kbd{font-family:inherit;font-weight:600;background:#F7F6F2;border:1px solid #D3C
 footer{border-top:1px solid #E4E1D8}
 footer .ic{padding-top:32px;padding-bottom:48px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 32px;font-size:14px;color:#4A5568}
 footer p{margin:0;max-width:34rem}
+.mobil-gonder{display:none;color:#E9A23B;font-weight:600;font-size:15px}
+.ozet-kod{font-family:Consolas,'Cascadia Mono',monospace;font-size:13px;word-break:break-all;background:#fff;border:1px solid #E4E1D8;border-radius:6px;padding:1px 6px}
+.yeni-etiket{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;background:#FFF1D6;color:#8A5A12;border-radius:999px;padding:2px 10px;margin-bottom:10px}
+@media (max-width:860px){.mobil-gonder{display:inline-block}}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Ketum Masaüstü", "operatingSystem": "Windows 10, Windows 11", "applicationCategory": "BusinessApplication", "softwareVersion": "0.9.9", "inLanguage": "tr", "url": "https://ketum.com.tr/indir/", "downloadUrl": "https://github.com/ketumveri/site/releases/latest/download/Ketum_Kurulum.exe", "image": "https://ketum.com.tr/paylasim.png", "description": "Word, Excel, CSV, PDF ve UYAP belgelerindeki kişisel verileri internete bağlanmadan maskeleyen ve gelen cevabı gerçek değerlere geri çeviren Windows uygulaması.", "publisher": {"@type": "Organization", "name": "Ketum", "url": "https://ketum.com.tr/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Ketum Masaüstü", "operatingSystem": "Windows 10, Windows 11", "applicationCategory": "BusinessApplication", "softwareVersion": "0.10.3", "datePublished": "2026-12-08", "releaseNotes": "https://ketum.com.tr/surumler/", "inLanguage": "tr", "url": "https://ketum.com.tr/indir/", "downloadUrl": "https://github.com/ketumveri/site/releases/latest/download/Ketum_Kurulum.exe", "image": "https://ketum.com.tr/paylasim.png", "description": "Word, Excel, CSV, PDF ve UYAP belgelerindeki kişisel verileri internete bağlanmadan maskeleyen ve gelen cevabı gerçek değerlere geri çeviren Windows uygulaması.", "publisher": {"@type": "Organization", "name": "Ketum", "url": "https://ketum.com.tr/"}}</script>
 </head>
 <body>
 <header class="ust">
@@ -74,7 +78,7 @@ footer p{margin:0;max-width:34rem}
       <svg width="40" height="40" viewBox="0 0 100 100" role="img" aria-label="Ketum logosu"><rect width="100" height="100" rx="22" fill="#F7F6F2"/><rect x="18" y="27" width="64" height="9" rx="4.5" fill="#14213D"/><rect x="18" y="45.5" width="46" height="11" rx="2" fill="#E9A23B"/><rect x="18" y="66" width="52" height="9" rx="4.5" fill="#14213D"/></svg>
       <span>Ketum</span>
     </a>
-    <nav aria-label="Sayfa bölümleri"><a href="#nasil">Nasıl çalışır</a><a href="#ozellikler">Özellikler</a><a href="#kurulum">Kurulum</a><a href="#gizlilik">Gizlilik</a><a href="../rehber/">Rehber</a><a href="../sss/">SSS</a></nav>
+    <nav aria-label="Sayfa bölümleri"><a href="#nasil">Nasıl çalışır</a><a href="#ozellikler">Özellikler</a><a href="#kurulum">Kurulum</a><a href="#gizlilik">Gizlilik</a><a href="../surumler/">Sürüm notları</a><a href="../rehber/">Rehber</a><a href="../sss/">SSS</a></nav>
   </div>
 </header>
 
@@ -87,7 +91,8 @@ footer p{margin:0;max-width:34rem}
       <div><a class="indir" href="https://github.com/ketumveri/site/releases/latest/download/Ketum_Kurulum.exe">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
         Windows için indir</a></div>
-      <p class="kucuk">Ketum 0.9 · Windows 10 ve 11 (64 bit) · yönetici izni gerekmez · kullanmak için lisans anahtarı gerekir.<br>Anahtarınız yoksa pilot için <a href="mailto:ketumveri@hotmail.com?subject=Ketum%20pilot%20lisans%C4%B1">ketumveri@hotmail.com</a> adresine yazın.</p>
+      <a class="mobil-gonder" href="mailto:?subject=Ketum%20indirme%20ba%C4%9Flant%C4%B1s%C4%B1&amp;body=Ketum'u%20Windows%20bilgisayar%C4%B1ma%20indirmek%20i%C3%A7in%3A%20https%3A%2F%2Fketum.com.tr%2Findir%2F">Telefondasınız mı? Bağlantıyı kendinize e-postayla gönderin</a>
+      <p class="kucuk">Ketum 0.10.3 · 8 Aralık 2026 · <a href="../surumler/">sürüm notları</a> · Windows 10 ve 11 (64 bit) · yönetici izni gerekmez · kullanmak için lisans anahtarı gerekir.<br>Anahtarınız yoksa pilot için <a href="mailto:ketumveri@hotmail.com?subject=Ketum%20pilot%20lisans%C4%B1">ketumveri@hotmail.com</a> adresine yazın.</p>
     </div>
     <div class="ornek" aria-label="Maskelenmiş metin örneği">
       <div class="b">Paylaşılan metin · uydurma örnek</div>
@@ -111,6 +116,12 @@ footer p{margin:0;max-width:34rem}
   <div class="ic">
     <h2>Neler yapabilirsiniz</h2>
     <div class="izgara">
+      <div class="kart"><span class="yeni-etiket">0.10 İLE YENİ</span><h3>Seçip kısayolla maskeleyin</h3><p>Herhangi bir programda metni seçip <kbd>Ctrl+Alt+K</kbd>'ye basın. Maskeli hâli panoya gelir; imlecin yanında açılan küçük kutu neyin maskelendiğini gösterir. İsterseniz Ayarlar'dan seçili metnin yerine doğrudan maskeli hâlinin yazılmasını açabilirsiniz.</p></div>
+      <div class="kart"><span class="yeni-etiket">0.10 İLE YENİ</span><h3>Cevabı kısayolla çevirin</h3><p>Yapay zekânın cevabını seçip <kbd>Ctrl+Alt+J</kbd>'ye basın. Gerçek değerler vurgulanmış olarak Ketum · Cevap penceresinde açılır; kopyalayın, Word olarak kaydedin ya da Ketum'da açın. Siz Kopyala demedikçe gerçek metin panoya girmez.</p></div>
+      <div class="kart"><span class="yeni-etiket">0.10 İLE YENİ</span><h3>Çalışma kodu</h3><p>Her çalışmaya KTM-7F3Q-9MZA gibi rastgele bir kod verilir. Yapay zekâdan cevabın sonuna bu kodu yazması istenir; kod maskeli Word, Excel ve PDF dosyalarının özelliklerine de yazılır. Cevap geri geldiğinde doğru çalışma tahminsiz bulunur. Kod kişisel veri taşımaz.</p></div>
+      <div class="kart"><span class="yeni-etiket">0.10 İLE YENİ</span><h3>Paylaşmadan önce son kontrol</h3><p>Maskeli metni kopyalamadan ya da kaydetmeden önce açıkta kalmış T.C. kimlik, IBAN, telefon ya da e-posta varsa Ketum uyarır. <b>Hepsini maskele ve devam et</b> ile tek tıkla kapatırsınız.</p></div>
+      <div class="kart"><span class="yeni-etiket">0.10 İLE YENİ</span><h3>İşlem geçmişi</h3><p>Hangi belgenin ne zaman maskelendiği, kopyalandığı, kaydedildiği ve geri çevrildiği. Tarihe, işleme ve koda göre süzülür; gerçek değerler tutulmaz, dosya adlarındaki kişi adları gizlenir. Kurum içi denetim için CSV olarak alınabilir.</p></div>
+      <div class="kart"><span class="yeni-etiket">0.10 İLE YENİ</span><h3>Komutlar ve parolalı yedek</h3><p>Sektörünüze göre hazır yapay zekâ istekleri ve kendi Komutlarım listeniz. Bilgisayar değiştirirken çalışmalarınızı, Listelerim'i ve Komutlarım'ı parolalı bir yedekle taşıyın.</p></div>
       <div class="kart"><h3>Her türlü belge</h3><p>Word (.docx), Excel (.xlsx), LibreOffice (.odt, .ods), CSV, PDF, UYAP (.udf) ve metin dosyaları. Başlıklar ve tablolar korunur; tablolarda sayılar ve tarihler yerinde kalır.</p></div>
       <div class="kart"><h3>Sektörünüze göre</h3><p>Ketum belgeye bakıp sektörü kendisi seçer, isterseniz siz değiştirirsiniz: genel, hukuk, müşteri hizmetleri, muhasebe ve finans, insan kaynakları. Hukukta davacı, davalı, tanık gibi roller; müşteri hizmetlerinde sipariş ve kargo numaraları; insan kaynaklarında sicil numarası ve ücret ayrıca maskelenir.</p></div>
       <div class="kart"><h3>Tablolarda sütun sütun</h3><p>"Ad Soyad", "TC", "Telefon" gibi başlıklı sütunlar bütünüyle maskelenir; tutar ve tarih sütunlarına dokunulmaz. Her sütunun ayarını siz de değiştirebilirsiniz.</p></div>
@@ -134,6 +145,8 @@ footer p{margin:0;max-width:34rem}
       <li>İlk açılışta size e-postayla gönderilen, <b>KTM1.</b> ile başlayan lisans anahtarını yapıştırıp <kbd>Etkinleştir</kbd>'e basın. Bu bir kez yapılır. Size yalnızca bir paylaşım paketi gönderildiyse anahtar gerekmez: <kbd>Paketi aç (.ketum)</kbd> düğmesini kullanın.</li>
     </ol>
     <p class="not"><b>Neden bu uyarı çıkıyor?</b> Ketum henüz yeni bir yazılım ve Windows, yeterince indirilmemiş programlar için bu uyarıyı gösterir. Uygulama internete bağlanmaz ve bilgisayarınızda yalnızca kendi klasörüne kurulur. Kaldırmak için: Ayarlar → Uygulamalar → Ketum → Kaldır. Kaldırırken lisans anahtarınızın ve kayıtlı çalışmalarınızın da silinip silinmeyeceği sorulur.</p>
+    <p class="not"><b>Kısayollar her zaman çalışsın:</b> Ayarlar'da "Pencereyi kapatınca arka planda çalışmaya devam et" ve "Windows açılınca Ketum'u arka planda başlat" seçeneklerini açın. Ketum saatin yanındaki simgede bekler.</p>
+    <p class="not"><b>İndirdiğiniz dosyayı doğrulamak isterseniz:</b> Ketum_Kurulum.exe 0.10.3 dosyasının SHA-256 özeti <span class="ozet-kod">7ce8bbb5bd9c865bd3810df38a848863326d54a71706d6318c1d70099ffb1224</span>. PowerShell'de <kbd>Get-FileHash .\Ketum_Kurulum.exe</kbd> komutuyla karşılaştırabilirsiniz.</p>
   </div>
 </section>
 
@@ -143,8 +156,9 @@ footer p{margin:0;max-width:34rem}
       <h2>Gizlilik</h2>
       <ul class="liste">
         <li>Ketum internete bağlanmaz; belgeleriniz hiçbir sunucuya gönderilmez. Lisans anahtarı da bilgisayarınızda, çevrimdışı doğrulanır.</li>
-        <li>Çalışmalarınız (maskeli belge ve hangi etiketin kime ait olduğu) yalnızca bu bilgisayarda, Windows hesabınıza bağlı bir anahtarla şifrelenerek saklanır ve varsayılan olarak 7 gün sonra kendiliğinden silinir. Süreyi değiştirebilir ya da saklamayı tamamen kapatabilirsiniz.</li>
+        <li>Çalışmalarınız (maskeli belge ve hangi etiketin kime ait olduğu) yalnızca bu bilgisayarda, Windows hesabınıza bağlı bir anahtarla şifrelenerek saklanır ve varsayılan olarak 1 yıl sonra kendiliğinden silinir. Süreyi değiştirebilir ya da saklamayı tamamen kapatabilirsiniz.</li>
         <li>Paylaşım paketi parolayla şifrelenir (scrypt ve AES-256); parola hiçbir yerde saklanmaz, unutulursa paket açılamaz. Paket gerçek kişisel veri taşır: yalnızca gerektiğinde ve gereken bilgilerle oluşturun.</li>
+        <li>Gerçek değerli metin Windows pano geçmişine alınmaz ve Ketum kapanınca panodan silinir. Kısayollar seçili metni almak için yalnızca bir an Ctrl+C gönderir; komut satırı pencerelerinde bunu yapmaz, panodaki metni kullanır.</li>
         <li>Kaydet dediğiniz dosyalar yalnızca sizin seçtiğiniz yere yazılır. Maskeli Word dosyasından yazar adı gibi belge bilgileri de temizlenir.</li>
         <li>Bu web sitesinde çerez kullanmayan ve sizi tanımlamayan bir ziyaret istatistiği aracı (Cloudflare Web Analytics) kullanılır. Ketum uygulamasının kendisi istatistik toplamaz.</li>
       </ul>

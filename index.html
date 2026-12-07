@@ -42,7 +42,13 @@ h1,h2,h3{font-family:'DM Sans',Arial,sans-serif;letter-spacing:-0.015em;line-hei
 .btn{display:inline-block;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:12px;font-size:17px}
 .btn.ana{background:#E9A23B;color:#14213D}.btn.ana:hover{background:#F0B455;color:#14213D}
 .btn.ikinci{border:1px solid #5B6782;color:#F7F6F2}.btn.ikinci:hover{border-color:#DDE1E8;color:#fff}
-.kucuk{font-size:14px;color:#B8C0CE;margin-top:16px}
+.kucuk{font-size:14px;color:#B8C0CE;margin-top:16px}.kahraman .kucuk a{color:#F7F6F2}
+.mobil-gonder{display:none;margin-top:18px;color:#E9A23B;font-weight:600;font-size:15px;padding:8px 0}
+.yeni{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.yeni div{background:#F7F6F2;border:1px solid #E4E1D8;border-radius:16px;padding:22px}
+.yeni h3{font-size:1.15rem;margin-bottom:8px}.yeni p{margin:0;color:#4A5568;font-size:16px}
+.yeni kbd{font-family:Consolas,'Cascadia Mono',monospace;font-size:14px;background:#fff;border:1px solid #DDE1E8;border-bottom-width:2px;border-radius:6px;padding:1px 6px;white-space:nowrap}
+.tum{display:inline-block;margin-top:24px;font-weight:600;color:#8A5A12}
 .ornek-kart{background:#fff;color:#14213D;border-radius:18px;padding:22px;box-shadow:0 20px 50px rgba(0,0,0,.25)}
 .ornek-kart .etiket{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#5B6782;margin:0 0 8px}
 .ornek-kart .metin{font-size:15.5px;line-height:1.7;margin:0 0 18px}
@@ -84,7 +90,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 20px}footer nav a{color:#4A5568}
 footer p{margin:0;max-width:34rem}
 @media (max-width:1000px){.sektorler{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:600px){.sektorler{grid-template-columns:1fr}.ust nav a.ic-bag{display:none}}
-@media (max-width:860px){.kahraman .ic,.kurum{grid-template-columns:1fr}.adimlar{grid-template-columns:1fr}.kahraman{padding-top:24px}}
+@media (max-width:860px){.kahraman .ic,.kurum{grid-template-columns:1fr}.adimlar,.yeni{grid-template-columns:1fr}.kahraman{padding-top:24px}.mobil-gonder{display:inline-block}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Ketum", "url": "https://ketum.com.tr/", "logo": "https://ketum.com.tr/logo.png", "email": "ketumveri@hotmail.com"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Ketum", "url": "https://ketum.com.tr/", "inLanguage": "tr"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "60 saniyede Ketum", "description": "Ketum, belgedeki adları, T.C. kimlik numaralarını, IBAN ve telefonları bilgisayarınızda etiketlerle maskeler; yapay zekâdan gelen cevabı gerçek değerlere geri çevirir. Videodaki bütün bilgiler uydurmadır.", "thumbnailUrl": "https://ketum.com.tr/medya/ketum_tanitim.jpg", "contentUrl": "https://ketum.com.tr/medya/ketum_tanitim.mp4", "uploadDate": "2026-11-29T23:59:00+03:00", "duration": "PT1M", "inLanguage": "tr"}</script>
 </head>
@@ -108,7 +114,8 @@ footer p{margin:0;max-width:34rem}
 <a class="btn ikinci" href="mailto:ketumveri@hotmail.com?subject=Ketum%2014%20g%C3%BCnl%C3%BCk%20deneme">14 gün ücretsiz deneyin</a>
 <a class="izle" href="#tanitim"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="none" stroke="#E9A23B" stroke-width="2"/><path d="M10 8l6 4-6 4z" fill="#E9A23B"/></svg>60 saniyelik videoyu izleyin</a>
 </div>
-<p class="kucuk">Windows 10 ve 11 · İnternete bağlanmaz · Deneme anahtarı e-postayla gönderilir</p>
+<a class="mobil-gonder" href="mailto:?subject=Ketum%20indirme%20ba%C4%9Flant%C4%B1s%C4%B1&amp;body=Ketum'u%20Windows%20bilgisayar%C4%B1ma%20indirmek%20i%C3%A7in%3A%20https%3A%2F%2Fketum.com.tr%2Findir%2F">Telefondasınız mı? Bağlantıyı kendinize e-postayla gönderin</a>
+<p class="kucuk">Sürüm 0.10.3 · Windows 10 ve 11 · İnternete bağlanmaz · Deneme anahtarı e-postayla gönderilir · <a href="surumler/">Yenilikler</a></p>
 </div>
 <div class="ornek-kart" aria-label="Uydurma bir örnek">
 <p class="etiket">Özgün metin (uydurma)</p>
@@ -138,7 +145,21 @@ footer p{margin:0;max-width:34rem}
 </div>
 </div></section>
 
-<section class="bolum beyaz" id="sektorler"><div class="ic">
+<section class="bolum beyaz" id="yenilikler"><div class="ic">
+<h2>0.10 ile gelenler</h2>
+<p class="giris">Ketum artık pencereyi açmadan da çalışıyor: seçin, kısayola basın.</p>
+<div class="yeni">
+<div><h3>Seçin, <kbd>Ctrl+Alt+K</kbd></h3><p>Word'de, e-postada ya da tarayıcıda bir metni seçip kısayola basın. Maskeli hâli panoya gelir; imlecin yanında açılan küçük kutu neyin maskelendiğini gösterir. Önce kopyalamanız gerekmez.</p></div>
+<div><h3>Cevap için <kbd>Ctrl+Alt+J</kbd></h3><p>Yapay zekânın cevabını seçip kısayola basın. Gerçek değerler vurgulanmış olarak bir pencerede açılır; oradan kopyalayın ya da Word olarak kaydedin. Siz Kopyala demedikçe gerçek metin panoya girmez.</p></div>
+<div><h3>Çalışma kodu</h3><p>Her çalışmaya KTM-7F3Q-9MZA gibi rastgele bir kod verilir ve yapay zekâdan cevabın sonuna bu kodu yazması istenir. Cevap günler sonra gelse de doğru çalışma tahminsiz bulunur. Kod kişisel veri taşımaz.</p></div>
+<div><h3>Paylaşmadan önce son kontrol</h3><p>Kopyalamadan ya da kaydetmeden önce metinde açıkta T.C. kimlik, IBAN ya da telefon kaldıysa Ketum uyarır. Tek tıkla hepsini maskeleyip devam edersiniz.</p></div>
+<div><h3>İşlem geçmişi</h3><p>Hangi belgenin ne zaman maskelendiği, kopyalandığı ve geri çevrildiği; tarihe ve işleme göre süzülür. Gerçek değerler tutulmaz. Kurum içi denetim için CSV olarak alınabilir.</p></div>
+<div><h3>Hazır komutlar ve yedek</h3><p>Sektörünüze göre hazır yapay zekâ istekleri ve kendi Komutlarım listeniz. Bilgisayar değiştirirken çalışmalarınızı parolalı bir yedekle taşırsınız.</p></div>
+</div>
+<a class="tum" href="surumler/">Bütün değişiklikler: sürüm notları →</a>
+</div></section>
+
+<section class="bolum" id="sektorler"><div class="ic">
 <h2>Sektörünüze göre ayar</h2>
 <p class="giris">Genel ayar her türlü yazışmada çalışır. Sektör ayarları, o işte sık geçen numara ve bilgileri de maskeler.</p>
 <div class="sektorler">
@@ -150,19 +171,20 @@ footer p{margin:0;max-width:34rem}
 </div>
 </div></section>
 
-<section class="bolum" id="guvenlik"><div class="ic">
+<section class="bolum beyaz" id="guvenlik"><div class="ic">
 <h2>Belgeniz bilgisayarınızda kalır</h2>
 <p class="giris">Ketum'un çalışması için internet gerekmez. Bize ya da başka bir sunucuya hiçbir belge gönderilmez.</p>
 <div class="iki">
 <div class="madde"><h3>İnternete bağlanmaz</h3><p>Açma, maskeleme, kaydetme ve geri çevirme bilgisayarınızda yapılır. Lisans anahtarı da çevrimdışı doğrulanır.</p></div>
-<div class="madde"><h3>Kayıtlar şifreli</h3><p>Son çalışmalarınız AES-256 ile şifrelenmiş olarak, varsayılan 7 gün saklanır. Süreyi kısaltabilir ya da hiç saklanmamasını seçebilirsiniz.</p></div>
+<div class="madde"><h3>Kayıtlar şifreli</h3><p>Çalışmalarınız yalnızca bu bilgisayarda, AES-256 ile şifrelenmiş olarak varsayılan 1 yıl saklanır. Süreyi kısaltabilir ya da hiç saklanmamasını seçebilirsiniz.</p></div>
+<div class="madde"><h3>Pano temiz kalır</h3><p>Gerçek değerli metin Windows pano geçmişine alınmaz ve Ketum kapanınca panodan silinir. Uygulama istatistik toplamaz.</p></div>
 <div class="madde"><h3>Güvenli paylaşım paketi</h3><p>Gerçek değerleri birine göndermeniz gerekirse belge parolayla şifrelenmiş tek bir dosyaya kaydedilir. Alıcı Ketum'u ücretsiz kurup parolayla açar.</p></div>
 <div class="madde"><h3>Biçim korunur</h3><p>Word'de başlıklar, tablolar, üst ve alt bilgi yerinde kalır; yazar bilgisi, yorumlar ve izlenen değişiklikler temizlenir. Excel'de sayılar sayı, tarihler tarih olarak kalır.</p></div>
 </div>
 <div class="uyari"><b>Bilmeniz gerekenler:</b> Otomatik maskeleme bir ilk geçiştir; sağlık bilgisi, küçük harfle yazılmış adlar ve dolaylı anlatımlar kaçabilir, paylaşmadan önce sonucu okuyun. Maskeleme anonimleştirme değildir; maskelenmiş metin de kişisel veri olarak korunmalıdır. <a href="rehber/maskeleme-anonimlestirme-farki/">Farkı okuyun.</a></div>
 </div></section>
 
-<section class="bolum beyaz"><div class="ic">
+<section class="bolum"><div class="ic">
 <h2>Rehber</h2>
 <p class="giris">Yapay zekâ araçlarını kişisel verileri riske atmadan kullanmak için kısa, kaynaklı yazılar.</p>
 <div class="yazilar">
@@ -170,10 +192,11 @@ footer p{margin:0;max-width:34rem}
 <a href="rehber/maskeleme-anonimlestirme-farki/">Maskeleme, anonimleştirme ve takma ad: farkları ne?</a>
 <a href="rehber/excel-tc-kimlik-gizleme/">Excel'de T.C. kimlik numarası ve kişisel veriler nasıl gizlenir?</a>
 <a href="rehber/word-kisisel-veri-gizleme/">Word belgesindeki kişisel veriler nasıl gizlenir?</a>
+<a href="rehber/yapay-zeka-kullanim-kurali/">Çalışanlar için yapay zekâ kullanım kuralı: örnek metin</a>
 </div>
 </div></section>
 
-<section class="bolum" id="kurumlar"><div class="ic">
+<section class="bolum beyaz" id="kurumlar"><div class="ic">
 <div class="kurum">
 <div>
 <h2 style="margin-bottom:14px">Kurumlar için: büyük veri setleri</h2>
@@ -189,7 +212,7 @@ footer p{margin:0;max-width:34rem}
 </div>
 </div></section>
 
-<section class="bolum beyaz son" id="iletisim"><div class="ic">
+<section class="bolum son" id="iletisim"><div class="ic">
 <h2>Kendi belgelerinizle deneyin</h2>
 <p>Ketum'u indirin ve 14 günlük deneme anahtarı için bize yazın. Sorularınız için de aynı adres: <a href="mailto:ketumveri@hotmail.com">ketumveri@hotmail.com</a></p>
 <div class="dugmeler">
@@ -201,7 +224,7 @@ footer p{margin:0;max-width:34rem}
 
 <footer><div class="ic">
 <span>Ketum · Kişisel veri maskeleme · <a href="mailto:ketumveri@hotmail.com">ketumveri@hotmail.com</a></span>
-<nav aria-label="Alt bağlantılar"><a href="hukuk/">Avukatlar için</a><a href="rehber/">Rehber</a><a href="sss/">Sık sorulan sorular</a><a href="indir/">İndir</a></nav>
+<nav aria-label="Alt bağlantılar"><a href="hukuk/">Avukatlar için</a><a href="rehber/">Rehber</a><a href="sss/">Sık sorulan sorular</a><a href="surumler/">Sürüm notları</a><a href="indir/">İndir</a></nav>
 <p>Ketum kişisel verileri maskeler. Maskeleme tek başına anonimleştirme değildir; verinin hukuki değerlendirmesi veri sorumlusu olarak size aittir. Sitede çerez kullanmayan ve sizi tanımlamayan bir ziyaret istatistiği aracı (Cloudflare Web Analytics) kullanılır.</p>
 </div></footer>
 
