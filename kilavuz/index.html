@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kullanım kılavuzu | Ketum</title>
+<meta name="description" content="Ketum Masaüstü adım adım: belgeyi maskeleme, kontrol, yapay zekâya gönderme, cevabı geri çevirme, Ctrl+Alt+K ve Ctrl+Alt+J kısayolları, listeler, işlem geçmişi ve yedek.">
+<meta property="og:title" content="Kullanım kılavuzu | Ketum">
+<meta property="og:description" content="Ketum Masaüstü adım adım: belgeyi maskeleme, kontrol, yapay zekâya gönderme, cevabı geri çevirme, Ctrl+Alt+K ve Ctrl+Alt+J kısayolları, listeler, işlem geçmişi ve yedek.">
+<meta property="og:url" content="https://ketum.com.tr/kilavuz/">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://ketum.com.tr/paylasim.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="Ketum">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://ketum.com.tr/kilavuz/">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<style>
+html{scroll-behavior:smooth}body{margin:0;background:#F7F6F2;color:#14213D;font-family:'Inter',Arial,sans-serif;font-size:18px;line-height:1.7}
+a{color:#14213D;text-underline-offset:3px}a:hover{color:#0B1426}
+h1,h2,h3{font-family:'DM Sans',Arial,sans-serif;letter-spacing:-0.015em;line-height:1.25}
+.ust{background:#14213D;color:#F7F6F2}.ust .ic{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding-top:18px;padding-bottom:18px}
+.ic{max-width:1120px;margin:0 auto;padding:0 24px}
+.logo{display:flex;align-items:center;gap:12px;color:#F7F6F2;text-decoration:none;min-height:44px}.logo span{font-family:'DM Sans',Arial,sans-serif;font-size:24px;font-weight:700}
+.ust nav a{color:#DDE1E8;text-decoration:none;padding:10px 0;margin-left:20px;font-size:15px}.ust nav a.etkin{color:#fff;font-weight:600}
+.yazi{max-width:760px;margin:0 auto;padding:48px 24px 72px}
+.yol{font-size:14px;color:#6B7280;margin:0 0 12px}.yol a{color:#6B7280}
+h1{font-size:clamp(1.9rem,4vw,2.6rem);margin:0 0 14px}
+.ozet{font-size:20px;color:#4A5568;margin:0 0 10px}
+.tarih{font-size:14px;color:#6B7280;margin:0 0 32px}
+h2{font-size:1.55rem;margin:44px 0 12px}h3{font-size:1.2rem;margin:28px 0 8px}
+p{margin:0 0 16px}ul,ol{padding-left:24px;margin:0 0 16px}li{margin:6px 0}
+.kutu{background:#fff;border:1px solid #E4E1D8;border-radius:14px;padding:18px 22px;margin:22px 0}
+.kutu.kisa{background:#14213D;color:#F7F6F2;border-color:#14213D}.kutu.kisa b{color:#E9A23B}
+.kutu.uyari{background:#FFF6E5;border-color:#F3D9A6;color:#5C3D0C;font-size:16px}
+table{border-collapse:collapse;width:100%;margin:18px 0;font-size:16px;background:#fff}th,td{border:1px solid #E4E1D8;padding:10px 12px;text-align:left;vertical-align:top}th{background:#F1EFE8}
+.ornek{font-family:Consolas,'Cascadia Mono',monospace;font-size:15px;background:#fff;border:1px solid #E4E1D8;border-radius:10px;padding:12px 14px;margin:8px 0 16px;white-space:pre-wrap}
+.cagri{display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between;background:#fff;border:1px solid #E4E1D8;border-radius:16px;padding:22px 24px;margin:40px 0}
+.cagri a.btn{background:#E9A23B;color:#14213D;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:12px}
+.kaynak{font-size:15px;color:#4A5568}
+.kartlar{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-top:24px}
+.kartlar a{display:block;background:#fff;border:1px solid #E4E1D8;border-radius:16px;padding:22px 24px;text-decoration:none}
+.kartlar a:hover{border-color:#2C3D63}.kartlar h2{font-size:1.25rem;margin:0 0 8px}.kartlar p{color:#4A5568;font-size:16px;margin:0}
+footer{border-top:1px solid #E4E1D8}footer .ic{padding-top:28px;padding-bottom:44px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 32px;font-size:14px;color:#4A5568}footer p{margin:0;max-width:34rem}
+figure{margin:22px 0 30px}
+figure img{width:100%;height:auto;border:1px solid #E4E1D8;border-radius:12px;display:block;background:#fff}
+figure.dar img{max-width:440px}
+figcaption{font-size:14px;color:#6B7280;margin-top:8px}
+kbd{font-family:Consolas,'Cascadia Mono',monospace;font-size:.85em;background:#fff;border:1px solid #DDE1E8;border-bottom-width:2px;border-radius:6px;padding:1px 6px;white-space:nowrap}
+.icindekiler{background:#fff;border:1px solid #E4E1D8;border-radius:14px;padding:18px 22px;margin:22px 0 34px}
+.icindekiler ul{margin:8px 0 0;padding-left:22px}.icindekiler li{margin:4px 0}
+.yazi h3{font-size:1.15rem;margin:26px 0 8px}
+.ipucu{border-left:4px solid #E9A23B;background:#FFF8EA;padding:12px 16px;border-radius:0 10px 10px 0;margin:18px 0}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Ketum kullanım kılavuzu", "description": "Ketum Masaüstü adım adım: belgeyi maskeleme, kontrol, yapay zekâya gönderme, cevabı geri çevirme, Ctrl+Alt+K ve Ctrl+Alt+J kısayolları, listeler, işlem geçmişi ve yedek.", "inLanguage": "tr", "dateModified": "2026-12-08", "url": "https://ketum.com.tr/kilavuz/", "about": {"@type": "SoftwareApplication", "name": "Ketum Masaüstü", "softwareVersion": "0.10.3", "operatingSystem": "Windows 10, Windows 11"}, "publisher": {"@type": "Organization", "name": "Ketum", "url": "https://ketum.com.tr/"}}</script>
+</head>
+<body>
+<header class="ust"><div class="ic">
+<a class="logo" href="../"><svg width="40" height="40" viewBox="0 0 100 100" role="img" aria-label="Ketum logosu"><rect width="100" height="100" rx="22" fill="#F7F6F2"/><rect x="18" y="27" width="64" height="9" rx="4.5" fill="#14213D"/><rect x="18" y="45.5" width="46" height="11" rx="2" fill="#E9A23B"/><rect x="18" y="66" width="52" height="9" rx="4.5" fill="#14213D"/></svg><span>Ketum</span></a>
+<nav aria-label="Site"><a href="../kilavuz/" class="etkin">Kılavuz</a><a href="../surumler/">Sürüm notları</a><a href="../rehber/">Rehber</a><a href="../indir/">İndir</a><a href="../#iletisim">İletişim</a></nav>
+</div></header>
+<main>
+<article class="yazi">
+<p class="yol"><a href="../">Ketum</a> › Kullanım kılavuzu</p>
+<h1>Kullanım kılavuzu</h1>
+<p class="ozet">Ketum Masaüstü 0.10.3 için adım adım: belgeyi maskeleyin, yapay zekâya gönderin, cevabı gerçek adlara geri çevirin.</p>
+<div class="icindekiler"><b>İçindekiler</b><ul><li><a href="#kurulum">Kurulum ve lisans</a></li><li><a href="#belge">1. Belgeyi açın</a></li><li><a href="#kontrol">2. Kontrol edin ve paylaşın</a></li><li><a href="#geri">3. Cevabı geri çevirin</a></li><li><a href="#kisayol">Kısayollar: pencereyi açmadan</a></li><li><a href="#listeler">Listelerim ve öğrenme</a></li><li><a href="#gecmis">İşlem geçmişi</a></li><li><a href="#ayarlar">Saklama, yedek ve diğer ayarlar</a></li><li><a href="#dikkat">Dikkat edilecekler</a></li></ul></div>
+<h2 id="kurulum">Kurulum ve lisans</h2>
+<ol>
+<li><a href="../indir/">İndir</a> sayfasından <b>Ketum_Kurulum.exe</b>'yi indirip çalıştırın. Yönetici izni istemez.</li>
+<li>Mavi bir "Windows kişisel bilgisayarınızı korudu" penceresi çıkarsa <kbd>Ek bilgi</kbd>, ardından <kbd>Yine de çalıştır</kbd>'a tıklayın.</li>
+<li>Ketum ilk açılışta lisans anahtarınızı ister. Anahtarı yapıştırıp <kbd>Etkinleştir</kbd>'e basın. Deneme anahtarı için <a href="mailto:ketumveri@hotmail.com?subject=Ketum%2014%20g%C3%BCnl%C3%BCk%20deneme">ketumveri@hotmail.com</a> adresine yazın.</li>
+</ol>
+<p>Lisansınızın türü ve bitiş tarihi pencerenin sağ altında görünür. Ketum internete bağlanmadan çalışır; lisans da çevrimdışı doğrulanır.</p>
+<h2 id="belge">1. Belgeyi açın</h2>
+<p>Belgeyi pencereye sürükleyin ya da <kbd>Dosya seç</kbd>'e basın. Word, Excel, LibreOffice, CSV, PDF, UYAP (.udf) ve metin dosyaları açılır. Kısa bir metin için <b>Ya da metni yapıştırın</b> alanını kullanın.</p>
+<p><b>Sektör</b> çoğu zaman <b>Otomatik</b> kalabilir: Ketum belgeye bakıp Hukuk, Müşteri hizmetleri, Muhasebe ve finans ya da İnsan kaynakları'nı kendisi seçer. Sektör, hangi bilgilerin arandığını ve kişilerin nasıl adlandırılacağını belirler; hukukta <b>[DAVACI_1]</b>, <b>[TANIK_1]</b> gibi.</p>
+<figure><img src="g/01_ana.webp" alt="Belge ekranı: sektör seçimi, dosya bırakma alanı ve Son çalışmalar" width="1600" height="1000" loading="lazy"><figcaption>Belge ekranı: sektör seçimi, dosya bırakma alanı ve Son çalışmalar</figcaption></figure>
+<p>Ketum'u denemek için <kbd>Örnek belgeyle dene</kbd>'ye basabilirsiniz; uydurma bir dilekçe açılır.</p>
+<h2 id="kontrol">2. Kontrol edin ve paylaşın</h2>
+<p>Maskeli belge solda, maskelenen bilgiler sağdaki <b>Maskelenenler</b> panelinde listelenir. Gerçek değerler yalnızca bu panelde görünür. Bir satıra tıklayınca metinde o yere gidilir.</p>
+<figure><img src="g/02_kontrol.webp" alt="Kontrol ekranı: solda maskeli belge, sağda maskelenenler ve rolleri" width="1600" height="1000" loading="lazy"><figcaption>Kontrol ekranı: solda maskeli belge, sağda maskelenenler ve rolleri</figcaption></figure>
+<h3>Kaçan bir bilgi görürseniz</h3>
+<p>Metinde fareyle seçip <kbd>Maskele</kbd>'ye basın (gerekirse türünü seçin). Seçtiğiniz ifade belgede geçtiği her yerde maskelenir.</p>
+<h3>Yanlışlıkla maskelenen bir şey varsa</h3>
+<ul>
+<li><b>✕</b>: kişisel veri değil, yalnızca bu belgede maskeyi kaldırır.</li>
+<li><b>⦸</b>: bir daha maskeleme; ifade <b>Asla maskeleme</b> listesine eklenir, sonraki belgelerde de maskelenmez.</li>
+<li>Kişinin rolünü (davacı, tanık, müşteri gibi) satırdaki menüden değiştirebilirsiniz.</li>
+</ul>
+<h3>Yapay zekâya gönderin</h3>
+<p><kbd>Maskeli metni kopyala</kbd>'ya basıp yapay zekâya yapıştırın. <b>Etiket notu ekle</b> açık kalsın: metnin başına, yapay zekâdan etiketleri değiştirmemesini ve cevabın sonuna çalışma kodunu yazmasını isteyen kısa bir not eklenir.</p>
+<p><kbd>Komutla ▾</kbd> maskeli metni hazır bir istekle birlikte kopyalar: dilekçeyi özetle, kronoloji çıkar, sade dille açıkla gibi. Kendi isteklerinizi <b>Komutlarım</b>'a ekleyebilirsiniz.</p>
+<figure><img src="g/03_komut.webp" alt="Komutla menüsü: sektöre göre hazır yapay zekâ istekleri" width="1600" height="1000" loading="lazy"><figcaption>Komutla menüsü: sektöre göre hazır yapay zekâ istekleri</figcaption></figure>
+<p>Maskeli belgeyi dosya olarak göndermek için <kbd>Kaydet…</kbd>: Word, Excel, PDF ya da metin olarak, biçimi korunarak kaydedilir.</p>
+<div class="ipucu"><b>Paylaşmadan önce son kontrol:</b> kopyalamadan ya da kaydetmeden önce metinde açıkta T.C. kimlik, IBAN, kart, telefon ya da e-posta kaldıysa Ketum uyarır. <kbd>Hepsini maskele ve devam et</kbd> ile tek tıkla kapatırsınız. Bilerek maskesini kaldırdığınız bilgiler için uyarı çıkmaz.</div>
+<p><kbd>Maskeleme raporu</kbd>, ne bulunduğunu ve nelere bakılması gerektiğini gerçek değer içermeden tek sayfada özetler; kurum içi kontrol için saklanabilir.</p>
+<h2 id="geri">3. Cevabı geri çevirin</h2>
+<p><kbd>Cevabı geri çevir →</kbd>'e basın, yapay zekânın cevabını <b>Gelen metin</b> alanına yapıştırıp <kbd>Gerçek değerlere çevir</kbd>'e basın. Etiketler gerçek değerlere döner; Türkçe ekler de uyarlanır: <b>[DAVACI_1]'in</b> → <b>Ayşe Karakaya'nın</b>.</p>
+<figure><img src="g/04_geri.webp" alt="Geri çevirme: solda yapay zekânın etiketli cevabı, sağda gerçek değerlerle sonuç" width="1600" height="1000" loading="lazy"><figcaption>Geri çevirme: solda yapay zekânın etiketli cevabı, sağda gerçek değerlerle sonuç</figcaption></figure>
+<p>Sonucu kopyalayın ya da Word, PDF veya metin olarak kaydedin. Cevap dosya olarak geldiyse <kbd>Dosyadan geri çevir</kbd>: maskeli Word, Excel ya da PDF aynı biçimde, gerçek değerlerle kaydedilir.</p>
+<p>Cevap günler sonra gelirse sorun değil: çalışma <b>Son çalışmalar</b>'da durur. Cevabın sonundaki çalışma kodu sayesinde Ketum doğru çalışmayı kendisi bulur.</p>
+<h2 id="kisayol">Kısayollar: pencereyi açmadan</h2>
+<p>Kısa yazışmalar için Ketum'un penceresini açmanız gerekmez.</p>
+<ol>
+<li>Word'de, Outlook'ta, tarayıcıda ya da PDF'te metni seçin ve <kbd>Ctrl+Alt+K</kbd>'ye basın. Maskeli hâli panoya gelir; imlecin yanında küçük bir kutu neyin maskelendiğini gösterir.</li>
+<li>Yapay zekâya <kbd>Ctrl+V</kbd> ile yapıştırın.</li>
+<li>Gelen cevabı seçip <kbd>Ctrl+Alt+J</kbd>'ye basın. Gerçek değerler vurgulanmış olarak bir pencerede açılır.</li>
+</ol>
+<figure class="dar"><img src="g/08_kutu.webp" alt="Ctrl+Alt+K sonrası imlecin yanında açılan kutu" width="880" height="256" loading="lazy"><figcaption>Ctrl+Alt+K sonrası imlecin yanında açılan kutu</figcaption></figure>
+<figure><img src="g/09_cevap.webp" alt="Ctrl+Alt+J sonrası açılan cevap penceresi: Ketum'da aç, Word olarak kaydet, Kopyala" width="1400" height="660" loading="lazy"><figcaption>Ctrl+Alt+J sonrası açılan cevap penceresi: Ketum'da aç, Word olarak kaydet, Kopyala</figcaption></figure>
+<p>Cevap penceresindeki gerçek metin, siz <kbd>Kopyala</kbd>'ya basmadıkça panoya girmez. Kısayolla yapılan her işlem Son çalışmalar'a kaydedilir.</p>
+<h3>Kısayolların her zaman çalışması için</h3>
+<p>Kısayollar Ketum açıkken ya da saatin yanındaki simgede beklerken çalışır. <b>Ayarlar › Pano kısayolları</b>'nda şunları açın:</p>
+<ul>
+<li><b>Pencereyi kapatınca arka planda çalışmaya devam et</b>: Ketum saatin yanındaki simgede kalır. Tamamen kapatmak için simgeye sağ tıklayıp <b>Ketum'dan çık</b>.</li>
+<li><b>Windows açılınca Ketum'u arka planda başlat</b>.</li>
+<li>İsteğe bağlı: <b>Seçili metnin yerine maskeli hâlini yaz</b>. Word ya da e-posta gibi yazılabilen yerlerde seçili metin olduğu yerde maskeli hâliyle değişir.</li>
+</ul>
+<h2 id="listeler">Listelerim ve öğrenme</h2>
+<p><b>Listelerim</b>, her zaman maskelenecek ya da hiç maskelenmeyecek ad, şirket ve ifadeleri tutar. Örneğin kendi büronuzun adını <b>Asla maskeleme</b>'ye, sık geçen bir müşteri kodunu <b>Her zaman maskele</b>'ye ekleyin.</p>
+<p><b>Ayarlar › Düzeltmelerimden otomatik öğren</b> açıksa elle maskelediğiniz ifadeler sormadan Her zaman listesine, maskesini kaldırdıklarınız Asla listesine eklenir. Kapalıyken Ketum her düzeltmeden sonra sorar.</p>
+<h2 id="gecmis">İşlem geçmişi</h2>
+<p><b>Ayarlar › Geçmişi göster</b>: hangi belgenin ne zaman maskelendiği, kopyalandığı, kaydedildiği ve geri çevrildiği. Gerçek değer tutulmaz, dosya adlarındaki kişi adları gizlenir. Son 400 günün kayıtları tutulur.</p>
+<figure><img src="g/07_gecmis.webp" alt="İşlem geçmişi: tarihe, işleme ve kaynağa göre süzülür, CSV olarak kaydedilir" width="1600" height="1000" loading="lazy"><figcaption>İşlem geçmişi: tarihe, işleme ve kaynağa göre süzülür, CSV olarak kaydedilir</figcaption></figure>
+<p>Belge adına, çalışma koduna, tarihe ve işleme göre süzebilir, sonucu <kbd>CSV olarak kaydet</kbd> ile kurum içi denetime verebilirsiniz. İsterseniz Ayarlar'dan kapatabilirsiniz.</p>
+<h2 id="ayarlar">Saklama, yedek ve diğer ayarlar</h2>
+<ul>
+<li><b>Saklama süresi:</b> çalışmalar bu bilgisayarda şifreli saklanır, varsayılan 1 yıl. Hiç saklamamayı ya da 1, 7, 30, 90, 180 günü seçebilirsiniz. <b>Bütün çalışmaları şimdi sil</b> hepsini hemen siler.</li>
+<li><b>Yedek:</b> çalışmaların anahtarları bu Windows hesabına bağlıdır. Bilgisayar değiştirmeden ya da Windows'u yeniden kurmadan önce <b>Yedek al…</b> ile parolalı bir yedek alın; yeni bilgisayarda <b>Yedekten geri yükle…</b>. Yedek çalışmaları, Listelerim'i ve Komutlarım'ı içerir.</li>
+<li><b>Etiketleri Türkçe harf kullanmadan yaz:</b> maskeli metni Türkçe harfleri bozan bir sisteme aktaracaksanız açın; [KİŞİ_1] yerine [KISI_1] yazılır.</li>
+<li><b>Paylaşım paketi:</b> gerçek değerleri birine göndermeniz gerekiyorsa belgeyi parolayla şifrelenmiş tek bir dosyada toplar; alıcı Ketum'u ücretsiz kurup lisanssız açar.</li>
+</ul>
+<h2 id="dikkat">Dikkat edilecekler</h2>
+<ul>
+<li>Otomatik maskeleme bir ilk geçiştir. Paylaşmadan önce maskeli metne mutlaka göz atın.</li>
+<li>Sağlık, din gibi özel nitelikli bilgiler, işyeri ve küçük yer adları otomatik maskelenmeyebilir. Ketum böyle ifadeler görürse uyarır; bunları elle maskeleyin.</li>
+<li>Yapay zekâ bir etiketi değiştirirse (örneğin [KİŞİ_1] yerine "Kişi 1" yazarsa) o yer geri çevrilmez. Etiket notu bunu büyük ölçüde önler; çevrilemeyen etiketler sonuçta belirtilir.</li>
+<li>Maskeleme anonimleştirme değildir. Maskeli metin "riski azaltılmış kişisel veri" olarak değerlendirilmelidir.</li>
+</ul>
+<p>Sorunuz mu var? <a href="../sss/">Sık sorulan sorular</a>'a bakın ya da <a href="mailto:ketumveri@hotmail.com">ketumveri@hotmail.com</a> adresine yazın.</p>
+<p style="font-size:14px;color:#6B7280">Görsellerdeki bütün ad, numara ve adresler uydurmadır. Son güncelleme: 8 Aralık 2026 · <a href="../surumler/">Sürüm notları</a></p>
+<div class="cagri"><div><b>Ketum Masaüstü</b><br><span style="color:#4A5568;font-size:16px">Windows 10 ve 11 · internete bağlanmaz</span></div><a class="btn" href="../indir/">İndir</a></div>
+</article>
+</main>
+<footer><div class="ic">
+<span>Ketum · <a href="mailto:ketumveri@hotmail.com">ketumveri@hotmail.com</a></span>
+<p>Rehber yazıları genel bilgilendirme amaçlıdır, hukuki görüş değildir. Bu web sitesinde çerez kullanmayan ve sizi tanımlamayan bir ziyaret istatistiği aracı (Cloudflare Web Analytics) kullanılır.</p>
+</div></footer>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d4f85b3ae92f4b23bec7610f5724673a"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
