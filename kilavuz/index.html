@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kullanım kılavuzu | Ketum</title>
-<meta name="description" content="Ketum Masaüstü adım adım: belgeyi maskeleme, kontrol, yapay zekâya gönderme, cevabı geri çevirme, Ctrl+Alt+K ve Ctrl+Alt+J kısayolları, listeler, işlem geçmişi ve yedek.">
+<meta name="description" content="Ketum Masaüstü adım adım: belgeyi maskeleme, kontrol, yapay zekâya gönderme, cevabı geri çevirme, Ctrl+Alt+K, Ctrl+Alt+J ve Ctrl+Alt+B kısayolları, Bilge ile belgelerde arama, listeler, işlem geçmişi ve yedek.">
 <meta property="og:title" content="Kullanım kılavuzu | Ketum">
-<meta property="og:description" content="Ketum Masaüstü adım adım: belgeyi maskeleme, kontrol, yapay zekâya gönderme, cevabı geri çevirme, Ctrl+Alt+K ve Ctrl+Alt+J kısayolları, listeler, işlem geçmişi ve yedek.">
+<meta property="og:description" content="Ketum Masaüstü adım adım: belgeyi maskeleme, kontrol, yapay zekâya gönderme, cevabı geri çevirme, Ctrl+Alt+K, Ctrl+Alt+J ve Ctrl+Alt+B kısayolları, Bilge ile belgelerde arama, listeler, işlem geçmişi ve yedek.">
 <meta property="og:url" content="https://ketum.com.tr/kilavuz/">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://ketum.com.tr/paylasim.png">
@@ -47,7 +47,7 @@ table{border-collapse:collapse;width:100%;margin:18px 0;font-size:16px;backgroun
 footer{border-top:1px solid #E4E1D8}footer .ic{padding-top:28px;padding-bottom:44px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 32px;font-size:14px;color:#4A5568}footer p{margin:0;max-width:34rem}
 figure{margin:22px 0 30px}
 figure img{width:100%;height:auto;border:1px solid #E4E1D8;border-radius:12px;display:block;background:#fff}
-figure.dar img{max-width:440px}
+figure.dar img{max-width:440px}figure.orta img{max-width:600px;margin:0 auto}
 figcaption{font-size:14px;color:#6B7280;margin-top:8px}
 kbd{font-family:Consolas,'Cascadia Mono',monospace;font-size:.85em;background:#fff;border:1px solid #DDE1E8;border-bottom-width:2px;border-radius:6px;padding:1px 6px;white-space:nowrap}
 .icindekiler{background:#fff;border:1px solid #E4E1D8;border-radius:14px;padding:18px 22px;margin:22px 0 34px}
@@ -55,7 +55,7 @@ kbd{font-family:Consolas,'Cascadia Mono',monospace;font-size:.85em;background:#f
 .yazi h3{font-size:1.15rem;margin:26px 0 8px}
 .ipucu{border-left:4px solid #E9A23B;background:#FFF8EA;padding:12px 16px;border-radius:0 10px 10px 0;margin:18px 0}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Ketum kullanım kılavuzu", "description": "Ketum Masaüstü adım adım: belgeyi maskeleme, kontrol, yapay zekâya gönderme, cevabı geri çevirme, Ctrl+Alt+K ve Ctrl+Alt+J kısayolları, listeler, işlem geçmişi ve yedek.", "inLanguage": "tr", "dateModified": "2026-12-08", "url": "https://ketum.com.tr/kilavuz/", "about": {"@type": "SoftwareApplication", "name": "Ketum Masaüstü", "softwareVersion": "0.10.4", "operatingSystem": "Windows 10, Windows 11"}, "publisher": {"@type": "Organization", "name": "Ketum", "url": "https://ketum.com.tr/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Ketum kullanım kılavuzu", "description": "Ketum Masaüstü adım adım: belgeyi maskeleme, kontrol, yapay zekâya gönderme, cevabı geri çevirme, Ctrl+Alt+K, Ctrl+Alt+J ve Ctrl+Alt+B kısayolları, Bilge ile belgelerde arama, listeler, işlem geçmişi ve yedek.", "inLanguage": "tr", "dateModified": "2026-12-20", "url": "https://ketum.com.tr/kilavuz/", "about": {"@type": "SoftwareApplication", "name": "Ketum Masaüstü", "softwareVersion": "0.11.0", "operatingSystem": "Windows 10, Windows 11"}, "publisher": {"@type": "Organization", "name": "Ketum", "url": "https://ketum.com.tr/"}}</script>
 </head>
 <body>
 <header class="ust"><div class="ic">
@@ -66,8 +66,8 @@ kbd{font-family:Consolas,'Cascadia Mono',monospace;font-size:.85em;background:#f
 <article class="yazi">
 <p class="yol"><a href="../">Ketum</a> › Kullanım kılavuzu</p>
 <h1>Kullanım kılavuzu</h1>
-<p class="ozet">Ketum Masaüstü 0.10.4 için adım adım: belgeyi maskeleyin, yapay zekâya gönderin, cevabı gerçek adlara geri çevirin.</p>
-<div class="icindekiler"><b>İçindekiler</b><ul><li><a href="#kurulum">Kurulum ve lisans</a></li><li><a href="#belge">1. Belgeyi açın</a></li><li><a href="#kontrol">2. Kontrol edin ve paylaşın</a></li><li><a href="#geri">3. Cevabı geri çevirin</a></li><li><a href="#kisayol">Kısayollar: pencereyi açmadan</a></li><li><a href="#listeler">Listelerim ve öğrenme</a></li><li><a href="#gecmis">İşlem geçmişi</a></li><li><a href="#ayarlar">Saklama, yedek ve diğer ayarlar</a></li><li><a href="#dikkat">Dikkat edilecekler</a></li></ul></div>
+<p class="ozet">Ketum Masaüstü 0.11 için adım adım: belgeyi maskeleyin, yapay zekâya gönderin, cevabı gerçek adlara geri çevirin.</p>
+<div class="icindekiler"><b>İçindekiler</b><ul><li><a href="#kurulum">Kurulum ve lisans</a></li><li><a href="#belge">1. Belgeyi açın</a></li><li><a href="#kontrol">2. Kontrol edin ve paylaşın</a></li><li><a href="#geri">3. Cevabı geri çevirin</a></li><li><a href="#kisayol">Kısayollar: pencereyi açmadan</a></li><li><a href="#arama">Belgelerimde ara (Bilge)</a></li><li><a href="#listeler">Listelerim ve öğrenme</a></li><li><a href="#gecmis">İşlem geçmişi</a></li><li><a href="#ayarlar">Saklama, yedek ve diğer ayarlar</a></li><li><a href="#dikkat">Dikkat edilecekler</a></li></ul></div>
 <h2 id="kurulum">Kurulum ve lisans</h2>
 <ol>
 <li><a href="../indir/">İndir</a> sayfasından <b>Ketum_Kurulum.exe</b>'yi indirip çalıştırın. Yönetici izni istemez.</li>
@@ -78,11 +78,11 @@ kbd{font-family:Consolas,'Cascadia Mono',monospace;font-size:.85em;background:#f
 <h2 id="belge">1. Belgeyi açın</h2>
 <p>Belgeyi pencereye sürükleyin ya da <kbd>Dosya seç</kbd>'e basın. Word, Excel, LibreOffice, CSV, PDF, UYAP (.udf) ve metin dosyaları açılır. Kısa bir metin için <b>Ya da metni yapıştırın</b> alanını kullanın.</p>
 <p><b>Sektör</b> çoğu zaman <b>Otomatik</b> kalabilir: Ketum belgeye bakıp Hukuk, Müşteri hizmetleri, Muhasebe ve finans ya da İnsan kaynakları'nı kendisi seçer. Sektör, hangi bilgilerin arandığını ve kişilerin nasıl adlandırılacağını belirler; hukukta <b>[DAVACI_1]</b>, <b>[TANIK_1]</b> gibi.</p>
-<figure><img src="g/01_ana.webp" alt="Belge ekranı: sektör seçimi, dosya bırakma alanı ve Son çalışmalar" width="1600" height="1000" loading="lazy"><figcaption>Belge ekranı: sektör seçimi, dosya bırakma alanı ve Son çalışmalar</figcaption></figure>
+<figure><img src="g/01_ana.webp" alt="Belge ekranı: sektör seçimi, dosya bırakma alanı ve Son çalışmalar" width="1600" height="899" loading="lazy"><figcaption>Belge ekranı: sektör seçimi, dosya bırakma alanı ve Son çalışmalar</figcaption></figure>
 <p>Ketum'u denemek için <kbd>Örnek belgeyle dene</kbd>'ye basabilirsiniz; uydurma bir dilekçe açılır.</p>
 <h2 id="kontrol">2. Kontrol edin ve paylaşın</h2>
 <p>Maskeli belge solda, maskelenen bilgiler sağdaki <b>Maskelenenler</b> panelinde listelenir. Gerçek değerler yalnızca bu panelde görünür. Bir satıra tıklayınca metinde o yere gidilir.</p>
-<figure><img src="g/02_kontrol.webp" alt="Kontrol ekranı: solda maskeli belge, sağda maskelenenler ve rolleri" width="1600" height="1000" loading="lazy"><figcaption>Kontrol ekranı: solda maskeli belge, sağda maskelenenler ve rolleri</figcaption></figure>
+<figure><img src="g/02_kontrol.webp" alt="Kontrol ekranı: solda maskeli belge, sağda maskelenenler ve rolleri" width="1600" height="899" loading="lazy"><figcaption>Kontrol ekranı: solda maskeli belge, sağda maskelenenler ve rolleri</figcaption></figure>
 <h3>Kaçan bir bilgi görürseniz</h3>
 <p>Metinde fareyle seçip <kbd>Maskele</kbd>'ye basın (gerekirse türünü seçin). Seçtiğiniz ifade belgede geçtiği her yerde maskelenir.</p>
 <h3>Yanlışlıkla maskelenen bir şey varsa</h3>
@@ -94,15 +94,16 @@ kbd{font-family:Consolas,'Cascadia Mono',monospace;font-size:.85em;background:#f
 <h3>Yapay zekâya gönderin</h3>
 <p><kbd>Maskeli metni kopyala</kbd>'ya basıp yapay zekâya yapıştırın. <b>Etiket notu ekle</b> açık kalsın: metnin başına, yapay zekâdan etiketleri değiştirmemesini ve cevabın sonuna çalışma kodunu yazmasını isteyen kısa bir not eklenir.</p>
 <p><kbd>Komutla ▾</kbd> maskeli metni hazır bir istekle birlikte kopyalar: dilekçeyi özetle, kronoloji çıkar, sade dille açıkla gibi. Kendi isteklerinizi <b>Komutlarım</b>'a ekleyebilirsiniz.</p>
-<figure><img src="g/03_komut.webp" alt="Komutla menüsü: sektöre göre hazır yapay zekâ istekleri" width="1600" height="1000" loading="lazy"><figcaption>Komutla menüsü: sektöre göre hazır yapay zekâ istekleri</figcaption></figure>
+<figure><img src="g/03_komut.webp" alt="Komutla menüsü: sektöre göre hazır yapay zekâ istekleri" width="1600" height="899" loading="lazy"><figcaption>Komutla menüsü: sektöre göre hazır yapay zekâ istekleri</figcaption></figure>
 <p>Maskeli belgeyi dosya olarak göndermek için <kbd>Kaydet…</kbd>: Word, Excel, PDF ya da metin olarak, biçimi korunarak kaydedilir.</p>
 <div class="ipucu"><b>Paylaşmadan önce son kontrol:</b> kopyalamadan ya da kaydetmeden önce metinde açıkta T.C. kimlik, IBAN, kart, telefon ya da e-posta kaldıysa Ketum uyarır. <kbd>Hepsini maskele ve devam et</kbd> ile tek tıkla kapatırsınız. Bilerek maskesini kaldırdığınız bilgiler için uyarı çıkmaz.</div>
 <p><kbd>Maskeleme raporu</kbd>, ne bulunduğunu ve nelere bakılması gerektiğini gerçek değer içermeden tek sayfada özetler; kurum içi kontrol için saklanabilir.</p>
 <h2 id="geri">3. Cevabı geri çevirin</h2>
 <p><kbd>Cevabı geri çevir →</kbd>'e basın, yapay zekânın cevabını <b>Gelen metin</b> alanına yapıştırıp <kbd>Gerçek değerlere çevir</kbd>'e basın. Etiketler gerçek değerlere döner; Türkçe ekler de uyarlanır: <b>[DAVACI_1]'in</b> → <b>Ayşe Karakaya'nın</b>.</p>
-<figure><img src="g/04_geri.webp" alt="Geri çevirme: solda yapay zekânın etiketli cevabı, sağda gerçek değerlerle sonuç" width="1600" height="1000" loading="lazy"><figcaption>Geri çevirme: solda yapay zekânın etiketli cevabı, sağda gerçek değerlerle sonuç</figcaption></figure>
+<figure><img src="g/04_geri.webp" alt="Geri çevirme: solda yapay zekânın etiketli cevabı, sağda gerçek değerlerle sonuç" width="1600" height="899" loading="lazy"><figcaption>Geri çevirme: solda yapay zekânın etiketli cevabı, sağda gerçek değerlerle sonuç</figcaption></figure>
 <p>Sonucu kopyalayın ya da Word, PDF veya metin olarak kaydedin. Cevap dosya olarak geldiyse <kbd>Dosyadan geri çevir</kbd>: maskeli Word, Excel ya da PDF aynı biçimde, gerçek değerlerle kaydedilir.</p>
-<p>Cevap günler sonra gelirse sorun değil: çalışma <b>Son çalışmalar</b>'da durur. Cevabın sonundaki çalışma kodu sayesinde Ketum doğru çalışmayı kendisi bulur.</p>
+<p>Cevap günler sonra gelirse sorun değil: çalışma <b>Son çalışmalar</b>'da durur. Cevabın sonundaki <b>Ketum kodu</b> (KTM-…) sayesinde Ketum doğru çalışmayı kendisi bulur; o sırada başka bir belge açık olsa bile cevabı yapıştırıp <kbd>Gerçek değerlere çevir</kbd>'e basmanız yeter, ait olduğu çalışma kendiliğinden açılır.</p>
+<div class="ipucu"><b>En kısa yol:</b> yapay zekânın cevabını kopyalayın, Ketum'un başlangıç ekranındaki <kbd>Yapay zekâdan cevap mı geldi? Panodan geri çevir</kbd>'e basın. Ketum panodaki cevabı alır, kodundan çalışmayı bulur ve çevirir.</div>
 <h2 id="kisayol">Kısayollar: pencereyi açmadan</h2>
 <p>Kısa yazışmalar için Ketum'un penceresini açmanız gerekmez.</p>
 <ol>
@@ -120,6 +121,30 @@ kbd{font-family:Consolas,'Cascadia Mono',monospace;font-size:.85em;background:#f
 <li><b>Windows açılınca Ketum'u arka planda başlat</b>.</li>
 <li>İsteğe bağlı: <b>Seçili metnin yerine maskeli hâlini yaz</b>. Word ya da e-posta gibi yazılabilen yerlerde seçili metin olduğu yerde maskeli hâliyle değişir.</li>
 </ul>
+<h2 id="arama">Belgelerimde ara (Bilge)</h2>
+<p>Ketum 0.11 ile gelen deneysel özellik: seçtiğiniz klasörlerdeki belgelerde Türkçe sorarak arama. Arama, TÜBİTAK BİLGEM'in Bilge-embedding-1B modelinden türetilen Ketum Arama Modeli ile bilgisayarınızda yapılır; internete bağlanmaz. Üst menüdeki <kbd>Belge ara</kbd> düğmesiyle açılır.</p>
+<h3>İlk kurulum</h3>
+<ol>
+<li><b>Arama paketini kurun.</b> Model ana kurulumda gelmez. Size gönderilen <b>Ketum_Arama_Paketi.zip</b> dosyasını indirin, Belge ara penceresinde <kbd>Arama paketini seç ve kur</kbd>'a basıp seçin. Ketum her dosyanın özetini doğrulayıp kurar; diskte yaklaşık 1,2 GB yer kaplar.</li>
+<li><b>Klasör ekleyin.</b> <kbd>+ Klasör ekle</kbd> ile aramak istediğiniz klasörleri seçin. Alt klasörler de okunur.</li>
+<li><b>Dizini güncelleyin.</b> <kbd>Dizini güncelle</kbd> belgeleri okur, bölümlere ayırır ve dizinler. İlk seferde belge sayısına göre biraz sürebilir; istediğiniz an <kbd>Durdur</kbd>'a basabilirsiniz. Sonraki güncellemelerde yalnızca yeni ve değişen belgeler işlenir.</li>
+</ol>
+<figure class="orta"><img src="g/10_ara_klasor.webp" alt="Belgelerimde ara penceresi: klasörler, dizin özeti ve arama kutusu" width="1000" height="876" loading="lazy"><figcaption>Klasörler ve dizin özeti. Okunabilen dosyalar: .docx, .pdf, .udf, .odt, .ods, .xlsx, .xlsm, .csv, .tsv, .txt, .md (en fazla 25 MB).</figcaption></figure>
+<h3>Anlamdan arama</h3>
+<p>Aklınızdaki gibi yazın ve <kbd>Ara</kbd>'ya basın: “işten haksız çıkarılan çalışanın davası” gibi. En ilgili bölüm en üstte, belge adı, türü ve klasörüyle gelir. <kbd>Belgeyi aç</kbd> belgeyi kendi programında açar. Yanındaki menüden bir <b>belge türü</b> seçip yalnızca o türde arayabilirsiniz.</p>
+<figure class="orta"><img src="g/11_ara_anlam.webp" alt="Anlamdan arama sonucu: en üstte işe iade dava dilekçesi" width="1000" height="1575" loading="lazy"><figcaption>“İşten haksız çıkarılan çalışanın davası” sorusuna en üstte işe iade dava dilekçesi geldi. Bütün belgeler uydurmadır.</figcaption></figure>
+<h3>Ad ve numara</h3>
+<p>Sorunuzda bir ad ya da numara varsa yalnızca onun gerçekten geçtiği belgeler gelir. Ad hiçbir belgede yoksa Ketum sonuç göstermez, uyarır.</p>
+<figure class="orta"><img src="g/12_ara_ad.webp" alt="Belgelerde geçmeyen bir ad arandığında çıkan uyarı" width="1000" height="974" loading="lazy"><figcaption>Belgelerde geçmeyen bir ad: sonuç yerine uyarı.</figcaption></figure>
+<p><b>Kişi ve numara</b> sekmesinde bir adın, soyadın ya da numaranın en az iki harfini yazın; belgelerinizde geçen kişiler, T.C. kimlik ve vergi numaraları, IBAN'lar, telefonlar, e-postalar, plakalar, dosya ve esas numaraları listelenir. Birine tıklayınca geçtiği belgeler açılır; <kbd>← Listeye dön</kbd> ile geri dönersiniz.</p>
+<figure class="orta"><img src="g/13_ara_kisi.webp" alt="Kişi ve numara sekmesi: seçilen kişinin geçtiği belge" width="1000" height="1252" loading="lazy"><figcaption>Kişi ve numara: “ek” yazıldı, Anıl Ekinci seçildi, geçtiği belge listelendi.</figcaption></figure>
+<h3>Bulduğunuzu yapay zekâya götürün</h3>
+<p>Sonuçlardan istediklerinizi işaretleyin (hiçbiri önceden seçili gelmez; <kbd>Tümünü seç</kbd> hepsini seçer) ve <kbd>Seçilenleri maskele ve yapay zekâya hazırla</kbd>'ya basın. Seçilen bölümler sorunuzla ve “yalnızca bu bölümlere dayan” talimatıyla birlikte kontrol ekranına gelir; adlar ve numaralar maskelenir, dosya adları gönderilmez. Bundan sonrası her zamanki gibi: kontrol edin, kopyalayın, cevabı geri çevirin.</p>
+<figure><img src="g/14_ara_gotur.webp" alt="Seçilen arama sonucu maskelenmiş hâliyle kontrol ekranında" width="1600" height="899" loading="lazy"><figcaption>Seçilen bölüm, soru ve talimatla birlikte maskelenmiş olarak kontrol ekranında.</figcaption></figure>
+<h3>Her yerden arama: Ctrl+Alt+B</h3>
+<p>Word'de ya da e-postada bir adı veya kısa bir ifadeyi (tek satır, en fazla 200 karakter) seçip <kbd>Ctrl+Alt+B</kbd>'ye basın; Ketum öne gelir ve onunla arar. Saatin yanındaki Ketum simgesine sağ tıklayıp <b>Belgelerimde ara</b>'yı da seçebilirsiniz.</p>
+<div class="ipucu"><b>Gizlilik:</b> belgelerin metni ve onlardan üretilen vektörler AES-256-GCM ile şifrelenip yalnızca bu bilgisayarda saklanır. Bir klasörü <kbd>Kaldır</kbd>'dığınızda ya da <kbd>Dizini sil</kbd>'e bastığınızda o kayıtlar silinir; belgelerinize dokunulmaz. Arama modeli çalışırken yaklaşık 1 GB bellek kullanır ve 10 dakika kullanılmazsa bellekten çıkar.</div>
+<p style="font-size:15px;color:#4A5568"><b>Bilge ile geliştirilmiştir</b> · <a href="https://bilge.gov.tr/license">bilge.gov.tr/license</a>. Ketum'un TÜBİTAK ile bir bağı yoktur; bu kullanım TÜBİTAK'ın onayı ya da desteği anlamına gelmez.</p>
 <h2 id="listeler">Listelerim ve öğrenme</h2>
 <p><b>Listelerim</b>, her zaman maskelenecek ya da hiç maskelenmeyecek ad, şirket ve ifadeleri tutar. Örneğin kendi büronuzun adını <b>Asla maskeleme</b>'ye, sık geçen bir müşteri kodunu <b>Her zaman maskele</b>'ye ekleyin.</p>
 <p><b>Ayarlar › Düzeltmelerimden otomatik öğren</b> açıksa elle maskelediğiniz ifadeler sormadan Her zaman listesine, maskesini kaldırdıklarınız Asla listesine eklenir. Kapalıyken Ketum her düzeltmeden sonra sorar.</p>

@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sürüm notları | Ketum</title>
-<meta name="description" content="Ketum Masaüstü'nün her sürümünde neyin değiştiği: 0.10.4 ile gelişmiş tanıma, IP adresi maskeleme ve tek tıkla deneme anahtarı isteme.">
+<meta name="description" content="Ketum Masaüstü'nün her sürümünde neyin değiştiği: 0.11 ile Bilge-embedding-1B ile belgelerde Türkçe arama, kişi ve numaraya göre belge bulma ve Ketum koduyla tek adımda geri çevirme.">
 <meta property="og:title" content="Sürüm notları | Ketum">
-<meta property="og:description" content="Ketum Masaüstü'nün her sürümünde neyin değiştiği: 0.10.4 ile gelişmiş tanıma, IP adresi maskeleme ve tek tıkla deneme anahtarı isteme.">
+<meta property="og:description" content="Ketum Masaüstü'nün her sürümünde neyin değiştiği: 0.11 ile Bilge-embedding-1B ile belgelerde Türkçe arama, kişi ve numaraya göre belge bulma ve Ketum koduyla tek adımda geri çevirme.">
 <meta property="og:url" content="https://ketum.com.tr/surumler/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://ketum.com.tr/paylasim.png">
@@ -60,6 +60,18 @@ footer{border-top:1px solid #E4E1D8}footer .ic{padding-top:28px;padding-bottom:4
 <h1>Sürüm notları</h1>
 <p class="ozet">Ketum Masaüstü'nün her sürümünde neyin değiştiği, en yenisi en üstte.</p>
 <div class="kutu">Yeni sürüme geçmek için <a href="../indir/">İndir</a> sayfasından kurulum dosyasını indirip çalıştırın. Eski sürümün üstüne kurulur; çalışmalarınız, ayarlarınız ve lisans anahtarınız korunur.</div>
+<h2>0.11.0 <span class="surum">· 20 Aralık 2026</span></h2>
+<ul>
+<li><b>Belgelerimde ara (deneysel):</b> seçtiğiniz klasörlerdeki Word, PDF, UYAP, LibreOffice, Excel, CSV ve metin belgelerinde Türkçe sorarak arama. Belgeler bölümlere ayrılıp TÜBİTAK BİLGEM'in Bilge-embedding-1B modelinden türetilen Ketum Arama Modeli (ONNX, 8 bit) ile bilgisayarınızda dizinlenir; kelimesi kelimesine geçmese de ilgili bölüm bulunur. Dizin (belge metni ve vektörler) AES-256-GCM ile şifrelenir. İnternete bağlanmaz.</li>
+<li><b>Ad ve numara süzgeci:</b> soruda bir ad ya da numara varsa yalnızca onun gerçekten geçtiği belgeler gösterilir; hiçbir belgede yoksa ilgisiz sonuç yerine uyarı çıkar.</li>
+<li><b>Kişi ve numara sekmesi:</b> ilk harflerini yazdığınız kişi, T.C. kimlik, vergi no, IBAN, telefon, e-posta, plaka, dosya/esas no ve şirketler listelenir; tıklayınca geçtiği belgeler açılır. Yazdığınız harflerle başlayanlar üstte.</li>
+<li><b>Belge türü süzgeci:</b> kira ve iş sözleşmesi, dava dilekçesi, icra takibi, ihtarname, vekâletname, tutanak, bilirkişi raporu, taahhütname, vergi/SGK, yazışma ve aydınlatma metni. Tür önce belgenin başlığından, yetmezse Bilge ile belirlenir.</li>
+<li><b>Bulunanı yapay zekâya hazırlama:</b> işaretlediğiniz bölümler sorunuzla birlikte normal maskeleme ekranına gelir; dosya adları gönderilmez. Hiçbir sonuç önceden seçili gelmez; <b>Tümünü seç</b> ile hepsini seçebilirsiniz.</li>
+<li><b>Ctrl+Alt+B:</b> seçili kısa bir ifadeyle (en fazla 200 karakter, tek satır) Ketum'u öne getirip arar. Saatin yanındaki simgede <b>Belgelerimde ara</b>.</li>
+<li><b>Ketum koduyla tek adımda geri çevirme:</b> başka bir çalışma açıkken bile cevaptaki Ketum kodu tanınır, ait olduğu çalışma açılır ve cevap çevrilir. Başlangıç ekranına <b>Panodan geri çevir</b> düğmesi eklendi.</li>
+<li>Arama modeli ana kurulumda gelmez; ayrı paket olarak kurulur (diskte yaklaşık 1,2 GB, çalışırken yaklaşık 1 GB bellek, 10 dakika kullanılmazsa bellekten çıkar). Ana kurulum dosyası yaklaşık 280 MB olarak kaldı.</li>
+<li>Bilge lisansı gereği arama penceresinde ve paketle gelen bildirimde “Bilge ile geliştirilmiştir · bilge.gov.tr/license” atfı yer alır. Bu kullanım TÜBİTAK'ın onayı ya da desteği anlamına gelmez.</li>
+</ul>
 <h2>0.10.4 <span class="surum">· 18 Aralık 2026</span></h2>
 <ul>
 <li><b>Gelişmiş tanıma:</b> kurallara ek olarak bilgisayarınızda çalışan küçük bir tanıma modeli. Küçük harfle yazılmış adları da yakalar; kanun, kurum ve şirket adlarını kişi sanıp gereksiz yere maskelemez. Model programın içinde gelir, internete bağlanmaz. Ayarlar → Tanıma'dan kapatılabilir.</li>
@@ -106,7 +118,7 @@ footer{border-top:1px solid #E4E1D8}footer .ic{padding-top:28px;padding-bottom:4
 <ul>
 <li>PDF olarak kaydetme, dosyadan geri çevirme, sütun değerlerinin serbest metinde de maskelenmesi ve sektör önerisi.</li>
 </ul>
-<div class="cagri"><div><b>Ketum 0.10.4</b><br><span style="color:#4A5568;font-size:16px">Windows 10 ve 11 · internete bağlanmaz</span></div><a class="btn" href="../indir/">İndir</a></div>
+<div class="cagri"><div><b>Ketum 0.11.0</b><br><span style="color:#4A5568;font-size:16px">Windows 10 ve 11 · internete bağlanmaz</span></div><a class="btn" href="../indir/">İndir</a></div>
 </article>
 </main>
 <footer><div class="ic">

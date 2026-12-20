@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BİLGE nedir? TÜBİTAK'ın Türkçe yapay zekâ modelleri ve Bilge-embedding-1B ile belgelerde anlamsal arama</title>
+<meta name="description" content="TÜBİTAK BİLGEM'in açık ağırlıklı Türkçe model ailesi BİLGE: hangi model ne işe yarar, embedding modeli nedir, anlamsal arama nasıl çalışır, Bilge-embedding-1B normal bir bilgisayarda nasıl çalıştırılır ve 74 belgelik küçük bir denemede kelime aramasıyla karşılaştırma.">
+<meta property="og:title" content="BİLGE nedir? TÜBİTAK'ın Türkçe yapay zekâ modelleri ve Bilge-embedding-1B ile belgelerde anlamsal arama">
+<meta property="og:description" content="TÜBİTAK BİLGEM'in açık ağırlıklı Türkçe model ailesi BİLGE: hangi model ne işe yarar, embedding modeli nedir, anlamsal arama nasıl çalışır, Bilge-embedding-1B normal bir bilgisayarda nasıl çalıştırılır ve 74 belgelik küçük bir denemede kelime aramasıyla karşılaştırma.">
+<meta property="og:url" content="https://ketum.com.tr/rehber/bilge-turkce-yapay-zeka/">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://ketum.com.tr/paylasim.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="Ketum">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://ketum.com.tr/rehber/bilge-turkce-yapay-zeka/">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<style>
+html{scroll-behavior:smooth}body{margin:0;background:#F7F6F2;color:#14213D;font-family:'Inter',Arial,sans-serif;font-size:18px;line-height:1.7}
+a{color:#14213D;text-underline-offset:3px}a:hover{color:#0B1426}
+h1,h2,h3{font-family:'DM Sans',Arial,sans-serif;letter-spacing:-0.015em;line-height:1.25}
+.ust{background:#14213D;color:#F7F6F2}.ust .ic{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding-top:18px;padding-bottom:18px}
+.ic{max-width:1120px;margin:0 auto;padding:0 24px}
+.logo{display:flex;align-items:center;gap:12px;color:#F7F6F2;text-decoration:none;min-height:44px}.logo span{font-family:'DM Sans',Arial,sans-serif;font-size:24px;font-weight:700}
+.ust nav a{color:#DDE1E8;text-decoration:none;padding:10px 0;margin-left:20px;font-size:15px}.ust nav a.etkin{color:#fff;font-weight:600}
+.yazi{max-width:760px;margin:0 auto;padding:48px 24px 72px}
+.yol{font-size:14px;color:#6B7280;margin:0 0 12px}.yol a{color:#6B7280}
+h1{font-size:clamp(1.9rem,4vw,2.6rem);margin:0 0 14px}
+.ozet{font-size:20px;color:#4A5568;margin:0 0 10px}
+.tarih{font-size:14px;color:#6B7280;margin:0 0 32px}
+h2{font-size:1.55rem;margin:44px 0 12px}h3{font-size:1.2rem;margin:28px 0 8px}
+p{margin:0 0 16px}ul,ol{padding-left:24px;margin:0 0 16px}li{margin:6px 0}
+.kutu{background:#fff;border:1px solid #E4E1D8;border-radius:14px;padding:18px 22px;margin:22px 0}
+.kutu.kisa{background:#14213D;color:#F7F6F2;border-color:#14213D}.kutu.kisa b{color:#E9A23B}
+.kutu.uyari{background:#FFF6E5;border-color:#F3D9A6;color:#5C3D0C;font-size:16px}
+table{border-collapse:collapse;width:100%;margin:18px 0;font-size:16px;background:#fff}th,td{border:1px solid #E4E1D8;padding:10px 12px;text-align:left;vertical-align:top}th{background:#F1EFE8}
+.ornek{font-family:Consolas,'Cascadia Mono',monospace;font-size:15px;background:#fff;border:1px solid #E4E1D8;border-radius:10px;padding:12px 14px;margin:8px 0 16px;white-space:pre-wrap}
+.cagri{display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between;background:#fff;border:1px solid #E4E1D8;border-radius:16px;padding:22px 24px;margin:40px 0}
+.cagri a.btn{background:#E9A23B;color:#14213D;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:12px}
+.kaynak{font-size:15px;color:#4A5568}
+.kartlar{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-top:24px}
+.kartlar a{display:block;background:#fff;border:1px solid #E4E1D8;border-radius:16px;padding:22px 24px;text-decoration:none}
+.kartlar a:hover{border-color:#2C3D63}.kartlar h2{font-size:1.25rem;margin:0 0 8px}.kartlar p{color:#4A5568;font-size:16px;margin:0}
+footer{border-top:1px solid #E4E1D8}footer .ic{padding-top:28px;padding-bottom:44px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 32px;font-size:14px;color:#4A5568}footer p{margin:0;max-width:34rem}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "BİLGE nedir? TÜBİTAK'ın Türkçe yapay zekâ modelleri ve Bilge-embedding-1B ile belgelerde anlamsal arama", "description": "TÜBİTAK BİLGEM'in açık ağırlıklı Türkçe model ailesi BİLGE: hangi model ne işe yarar, embedding modeli nedir, anlamsal arama nasıl çalışır, Bilge-embedding-1B normal bir bilgisayarda nasıl çalıştırılır ve 74 belgelik küçük bir denemede kelime aramasıyla karşılaştırma.", "datePublished": "2026-12-20", "dateModified": "2026-12-20", "inLanguage": "tr", "image": "https://ketum.com.tr/paylasim.png", "mainEntityOfPage": "https://ketum.com.tr/rehber/bilge-turkce-yapay-zeka/", "author": {"@type": "Organization", "name": "Ketum", "url": "https://ketum.com.tr/"}, "publisher": {"@type": "Organization", "name": "Ketum", "logo": {"@type": "ImageObject", "url": "https://ketum.com.tr/logo.png"}}, "about": [{"@type": "Thing", "name": "BİLGE (TÜBİTAK BİLGEM dil modeli ailesi)"}, {"@type": "Thing", "name": "Anlamsal arama"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "BİLGE ücretsiz mi, ticari olarak kullanılabilir mi?", "acceptedAnswer": {"@type": "Answer", "text": "Modeller açık ağırlıklı olarak indirilebiliyor ve API ya da abonelik ücreti yok. Lisans (bilge-community-1.0) Apache 2.0'a ek şartlar koyuyor: ürününüzde \"Built with Bilge\" ya da \"Bilge ile geliştirilmiştir\" notunu bilge.gov.tr/license bağlantısıyla göstermek, türettiğiniz modele kendi adınızla başlayan bir ad vermek ve TÜBİTAK'ın onayını ima etmemek gibi. Kendi kullanımınız için lisans metnini okuyun; gerekirse bir avukata danışın."}}, {"@type": "Question", "name": "Bilge-embedding-1B sohbet edebilir mi?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Embedding modelleri metin üretmez; metni anlamını temsil eden bir sayı dizisine (vektöre) çevirir. Arama, benzer belgeleri bulma, sınıflandırma ve yapay zekâya doğru bölümleri götürme (RAG) için kullanılır."}}, {"@type": "Question", "name": "Normal bir bilgisayarda çalışır mı?", "acceptedAnswer": {"@type": "Answer", "text": "Ekran kartı olmadan da çalışır. Bizim denememizde 8 bite indirilmiş ONNX sürümü dizüstü bir bilgisayarda (Intel i7-11800H, 16 GB bellek) yaklaşık 1 GB bellek kullandı ve belge başına 0,08 saniye sürdü. Modelin özgün hâli aynı bilgisayarda belge başına yaklaşık 1,5 saniye sürdü."}}, {"@type": "Question", "name": "Belgelerim TÜBİTAK'a gider mi?", "acceptedAnswer": {"@type": "Answer", "text": "Model kendi bilgisayarınızda ya da sunucunuzda çalıştığında yazdıklarınız ve belgeleriniz TÜBİTAK'ın sunucularına gönderilmez. Ancak belgelerden üretilen vektörler de kişisel veri sayılmalı ve belgeler gibi korunmalıdır."}}]}</script>
+</head>
+<body>
+<header class="ust"><div class="ic">
+<a class="logo" href="../../"><svg width="40" height="40" viewBox="0 0 100 100" role="img" aria-label="Ketum logosu"><rect width="100" height="100" rx="22" fill="#F7F6F2"/><rect x="18" y="27" width="64" height="9" rx="4.5" fill="#14213D"/><rect x="18" y="45.5" width="46" height="11" rx="2" fill="#E9A23B"/><rect x="18" y="66" width="52" height="9" rx="4.5" fill="#14213D"/></svg><span>Ketum</span></a>
+<nav aria-label="Site"><a href="../../rehber/" class="etkin">Rehber</a><a href="../../indir/">İndir</a><a href="../../#iletisim">İletişim</a></nav>
+</div></header>
+<main>
+<article class="yazi">
+<p class="yol"><a href="../">Rehber</a> › BİLGE ve anlamsal arama</p>
+<h1>BİLGE nedir? TÜBİTAK'ın Türkçe yapay zekâ modelleri ve Bilge-embedding-1B ile belgelerde anlamsal arama</h1>
+<p class="ozet">TÜBİTAK BİLGEM, 11 Aralık 2026'da Türkçe odaklı dil modeli ailesi BİLGE'yi indirilebilir hâlde yayımladı. Ailenin en az konuşulan ama günlük işte belki en hemen işe yarayan üyesi bir sohbet modeli değil: belgeleri anlamına göre bulmaya yarayan Bilge-embedding-1B.</p>
+<p class="tarih">Güncelleme: 20 Aralık 2026 · Okuma süresi: 8 dakika</p>
+
+<div class="kutu kisa"><b>Kısa cevap:</b> BİLGE, kendi bilgisayarınıza ya da sunucunuza indirip çalıştırabileceğiniz açık ağırlıklı Türkçe modellerden oluşan bir aile. Bilge-embedding-1B metni bir sayı dizisine (vektöre) çevirir; anlamca yakın metinlerin vektörleri de birbirine yakın düşer. Böylece "kiracının evi boşaltacağına dair verdiği yazılı söz" diye sorup, içinde bu ifade geçmeyen "Tahliye Taahhütnamesi"ni bulabilirsiniz. 8 bite indirilmiş hâli sıradan bir dizüstü bilgisayarda, ekran kartı olmadan çalışabiliyor.</div>
+
+<h2>BİLGE model ailesinde neler var?</h2>
+<p>Webrazzi'nin duyuruya dayanan haberine göre aile beş modelden oluşuyor. Modeller açık ağırlıklı; bilge.gov.tr üzerinden indirilip kullanıcının kendi bilgisayarında ya da sunucusunda çalıştırılıyor ve modele girilen belgeler TÜBİTAK'ın sunucularına gönderilmiyor. Haberde, eğitim için yaklaşık 1 trilyon Türkçe kelimelik bir havuz oluşturulduğu ve süzme sonrası 250 milyar token seçildiği de belirtiliyor.</p>
+<table>
+<tr><th>Model</th><th>Ne için</th><th>Not</th></tr>
+<tr><td>Bilge-1B-base</td><td>Küçük taban dil modeli</td><td>Llama mimarisiyle sıfırdan eğitilmiş; duyuruda daha sonra yayımlanacağı belirtildi</td></tr>
+<tr><td>Bilge-9B-base</td><td>Kurum içi yapay zekâ uygulamaları için taban model</td><td>BF16 biçiminde en az 24 GB ekran kartı belleği istiyor</td></tr>
+<tr><td>Bilge-gemma3-27B-it</td><td>Genel amaçlı model</td><td>Gemma 3 üzerine Türkçe eğitim; duyuruda daha sonra yayımlanacağı belirtildi</td></tr>
+<tr><td>Bilge-gemma3-27B-translate</td><td>Türkçe ↔ İngilizce çeviri</td><td>En az 80 GB ekran kartı belleği istiyor</td></tr>
+<tr><td>Bilge-embedding-1B</td><td>Anlamsal arama, sınıflandırma, RAG</td><td>Yaklaşık 1,3 milyar parametre</td></tr>
+</table>
+<p>Tablodan görüldüğü gibi büyük modeller ciddi donanım istiyor. Embedding modeli ise küçük ve sıradan bilgisayarlarda denenebilecek tek üye.</p>
+
+<h2>Embedding modeli nedir, sohbet modelinden farkı ne?</h2>
+<p>Sohbet modelleri metin üretir. Embedding modelleri üretmez; aldıkları metni, anlamını özetleyen uzun bir sayı dizisine çevirir. Bilge-embedding-1B'nin çıktısı 2.048 sayıdan oluşan bir vektör. Bu sayılar tek tek bir şey ifade etmez, ama iki metnin vektörleri karşılaştırılabilir: anlamca yakın iki metnin vektörleri arasındaki açı küçüktür.</p>
+<p>Bu, kelime aramasının yapamadığı bir şeyi mümkün kılar. Kelime araması "kart borcu" ile "kredi kartı borcunun taksitlendirilmesi" arasındaki ilişkiyi ortak kelimelerden kurar; "evi boşaltma sözü" ile "tahliye taahhüdü" arasında ise ortak kelime yoktur. Embedding modeli ikisini de aynı konunun anlatımı olarak tanıyabilir.</p>
+
+<h2>Anlamsal arama adım adım nasıl çalışır?</h2>
+<ol>
+<li><b>Parçalama:</b> uzun belgeler birkaç paragraflık bölümlere ayrılır. Böylece bir bilgi yüz sayfalık bir dosyanın ortasında da olsa bulunabilir.</li>
+<li><b>Dizinleme:</b> her bölüm modelden geçirilip vektöre çevrilir ve saklanır. Bu iş bir kez yapılır; sonra yalnızca yeni ya da değişen belgeler işlenir.</li>
+<li><b>Soru:</b> aradığınız şey de aynı modelle vektöre çevrilir. Bilge-embedding-1B soruların başına kısa bir görev yönergesi eklenmesini bekliyor; belgeler yönergesiz işleniyor.</li>
+<li><b>Sıralama:</b> soru vektörüne en yakın bölümler en üstte gösterilir.</li>
+<li><b>İsteğe bağlı (RAG):</b> bulunan bölümler bir sohbet modeline "yalnızca bunlara dayanarak cevap ver" diye verilir. Model bütün arşivi değil, yalnızca ilgili birkaç bölümü görür.</li>
+</ol>
+
+<h2>Küçük bir deneme: kelime aramasına karşı Bilge</h2>
+<p>Bu yazı için 74 uydurma belgeden oluşan bir klasör hazırladık: kira, iş ve satış vaadi sözleşmeleri, ihtarname, vekâletname, dava dilekçeleri, tutanaklar, vergi ve SGK yazıları, e-postalar, sunucu kayıtları. Sonra her biri tek bir belgeyi hedefleyen 26 soru yazdık. Soruların çoğu belgedeki kelimeleri kullanmıyor; örneğin hedefi "Tahliye Taahhütnamesi" olan soru "Kiracının daireyi boşaltacağına dair verdiği yazılı söz".</p>
+<table>
+<tr><th>Yöntem</th><th>Doğru belge ilk sırada</th><th>Doğru belge ilk üçte</th><th>Belge başına süre</th></tr>
+<tr><td>Kelime eşleşmesi (TF-IDF)</td><td>13 / 26</td><td>18 / 26</td><td>çok kısa</td></tr>
+<tr><td>multilingual-e5-small</td><td>20 / 26</td><td>22 / 26</td><td>0,014 sn</td></tr>
+<tr><td>Bilge-embedding-1B (özgün, BF16)</td><td>25 / 26</td><td>26 / 26</td><td>1,47 sn</td></tr>
+<tr><td>Bilge-embedding-1B (ONNX, 8 bit)</td><td>24 / 26</td><td>26 / 26</td><td>0,08 sn</td></tr>
+</table>
+<p>En çarpıcı örnek "Kredi kartı borcunun taksitlendirilmesi önerisi" sorusuydu. Hedef belge bir bankanın müşterisine yazdığı, "kart borcunuzun ödenmemesi nedeniyle" diye başlayan bir yapılandırma teklifiydi. Kelime araması bu belgeyi 74 belge arasında 72. sıraya koydu; Bilge ilk sıraya.</p>
+<div class="kutu uyari"><b>Bu bir kıyaslama testi değildir.</b> Belgeler ve sorular uydurmadır, sayı azdır ve soruları biz yazdık. Ölçüm tek bir bilgisayarda (Intel i7-11800H, 16 GB bellek, ekran kartı kullanılmadan) yapıldı. Kendi belgelerinizde sonuç farklı olabilir; karar vermeden önce kendi örneklerinizle deneyin.</div>
+
+<h2>Kendi bilgisayarınızda çalıştırmak</h2>
+<p>Bilge-embedding-1B'ye erişmek için lisans sözleşmesini ve ad kullanım politikasını kabul etmeniz gerekiyor. Model, sentence-transformers kütüphanesiyle birkaç satırda çalıştırılabiliyor; ancak özgün hâli ekran kartı olmayan bir bilgisayarda yavaş: denememizde belge başına yaklaşık 1,5 saniye sürdü ve 3 GB'a yakın ek bellek kullandı.</p>
+<p>Modeli ONNX biçimine çevirip ağırlıklarını 8 bite indirdiğimizde (dinamik nicemleme) dosya yaklaşık 1,2 GB'a, bellek kullanımı yaklaşık 1 GB'a, belge başına süre 0,08 saniyeye indi; model 2 saniyede yüklendi. Bedeli küçük bir isabet kaybıydı: 26 sorudan biri ilk sıradan ikinci sıraya düştü. Böyle bir dönüşüm yaparsanız ortaya çıkan model "türetilmiş model" sayılır; dağıtacaksanız lisansın adlandırma ve atıf şartlarına uymanız gerekir.</p>
+
+<h2>Lisansta nelere dikkat etmeli?</h2>
+<p>Modeller "TÜBİTAK Bilge Community License" (bilge-community-1.0) ile sunuluyor. Metin Apache 2.0 lisansını temel alıyor ve ek şartlar koyuyor. Öne çıkanlar:</p>
+<ul>
+<li><b>Atıf:</b> modeli kullanan, herkese açık bir ürün ya da hizmet, "Built with Bilge" ya da Türkçesiyle "Bilge ile geliştirilmiştir" notunu bilge.gov.tr/license bağlantısıyla belgelerinde ya da "hakkında" sayfasında göstermeli.</li>
+<li><b>Adlandırma:</b> türetilmiş bir modeli dağıtacaksanız adı sizin adınızla başlamalı; "Tübitak Bilge" ancak ikinci sırada geçebilir.</li>
+<li><b>Onay ima etmeme:</b> ürününüzün TÜBİTAK tarafından onaylandığı, test edildiği ya da desteklendiği izlenimi verilemez.</li>
+<li><b>Kabul edilebilir kullanım:</b> hukuka aykırı içerik ya da başkalarının kişisel veri haklarını ihlal eden kullanım gibi yasak alanlar sayılıyor.</li>
+</ul>
+<p>Bu özet hukuki görüş değildir. Ticari bir üründe kullanmadan önce lisans metninin tamamını okuyun; gerekirse bir avukata danışın.</p>
+
+<h2>Gizlilik: yerelde çalışmak yetiyor mu?</h2>
+<p>Modeli kendi bilgisayarınızda çalıştırmak, belgelerin bir bulut hizmetine gitmemesi demek. Bu, avukatlık, muhasebe ve sağlık gibi gizlilik yükümlülüğü olan işlerde büyük fark. Yine de iki noktayı unutmayın:</p>
+<ul>
+<li><b>Vektörler de veridir.</b> Araştırmalar, embedding vektörlerinden özgün metnin büyük kısmının geri üretilebildiğini gösterdi; bir çalışmada 32 tokenlik kısa metinlerin %92'si tam olarak geri elde edildi. Dizini belgelerin kendisi gibi şifreli saklayın ve paylaşmayın.</li>
+<li><b>Bulunan bölümü başka yere götürürken</b> içindeki kişisel verileri ayrıca düşünün. Arama yerelde kalsa bile, bulunanı bir bulut yapay zekâ aracına yapıştırdığınızda o metin dışarı çıkar. Önce <a href="../maskeleme-anonimlestirme-farki/">maskeleme ile anonimleştirme arasındaki farka</a> ve <a href="../yapay-zekaya-kisisel-veri/">yapay zekâya veri vermeden önceki kontrol listesine</a> bakın.</li>
+</ul>
+
+<h2>Sık sorulanlar</h2>
+<h3>BİLGE ücretsiz mi, ticari olarak kullanılabilir mi?</h3>
+<p>Modeller açık ağırlıklı olarak indirilebiliyor ve API ya da abonelik ücreti yok. Lisans (bilge-community-1.0) Apache 2.0'a ek şartlar koyuyor: ürününüzde "Built with Bilge" ya da "Bilge ile geliştirilmiştir" notunu bilge.gov.tr/license bağlantısıyla göstermek, türettiğiniz modele kendi adınızla başlayan bir ad vermek ve TÜBİTAK'ın onayını ima etmemek gibi. Kendi kullanımınız için lisans metnini okuyun; gerekirse bir avukata danışın.</p>
+<h3>Bilge-embedding-1B sohbet edebilir mi?</h3>
+<p>Hayır. Embedding modelleri metin üretmez; metni anlamını temsil eden bir sayı dizisine (vektöre) çevirir. Arama, benzer belgeleri bulma, sınıflandırma ve yapay zekâya doğru bölümleri götürme (RAG) için kullanılır.</p>
+<h3>Normal bir bilgisayarda çalışır mı?</h3>
+<p>Ekran kartı olmadan da çalışır. Bizim denememizde 8 bite indirilmiş ONNX sürümü dizüstü bir bilgisayarda (Intel i7-11800H, 16 GB bellek) yaklaşık 1 GB bellek kullandı ve belge başına 0,08 saniye sürdü. Modelin özgün hâli aynı bilgisayarda belge başına yaklaşık 1,5 saniye sürdü.</p>
+<h3>Belgelerim TÜBİTAK'a gider mi?</h3>
+<p>Model kendi bilgisayarınızda ya da sunucunuzda çalıştığında yazdıklarınız ve belgeleriniz TÜBİTAK'ın sunucularına gönderilmez. Ancak belgelerden üretilen vektörler de kişisel veri sayılmalı ve belgeler gibi korunmalıdır.</p>
+
+<p class="kaynak"><b>Kaynaklar:</b> <a href="https://webrazzi.com/2026/12/11/tubitakin-gelistirdigi-turkce-buyuk-dil-modeli-ailesi-bilge-kullanima-sunuldu/">Webrazzi, "TÜBİTAK'ın geliştirdiği Türkçe büyük dil modeli ailesi BİLGE kullanıma sunuldu" (11 Aralık 2026)</a> · <a href="https://www.unite.ai/tubitak-bilgem-releases-bilge-turkish-ai-models-for-local-deployment/">Unite.AI, BİLGE modellerinin yerel kullanım için yayımlanması</a> · <a href="https://bilge.gov.tr/license">bilge.gov.tr/license</a> ve modelle birlikte gelen LICENSE ve NOTICE dosyaları · <a href="https://aclanthology.org/2023.emnlp-main.765/">Morris ve ark., "Text Embeddings Reveal (Almost) As Much As Text", EMNLP 2023</a> · Deneme: 74 uydurma belge ve 26 soru, Aralık 2026.</p>
+<p class="kaynak">BİLGE, TÜBİTAK BİLGEM'in modelidir. Bu yazı bağımsız bir değerlendirmedir; TÜBİTAK ya da TÜBİTAK BİLGEM tarafından hazırlanmamış, onaylanmamış ya da desteklenmemiştir.</p>
+<div class="cagri"><div><b>Ketum Masaüstü</b><br><span style="color:#4A5568;font-size:16px">Belgelerinizdeki kişisel verileri bilgisayarınızda maskeleyin; klasörlerinizde Türkçe sorarak arayın. Arama Bilge-embedding-1B ile çalışır, internete bağlanmaz.</span></div><a class="btn" href="../../belge-arama/">Nasıl çalışıyor?</a></div>
+</article>
+</main>
+<footer><div class="ic">
+<span>Ketum · <a href="mailto:ketumveri@hotmail.com">ketumveri@hotmail.com</a></span>
+<p>Rehber yazıları genel bilgilendirme amaçlıdır, hukuki görüş değildir. Bu web sitesinde çerez kullanmayan ve sizi tanımlamayan bir ziyaret istatistiği aracı (Cloudflare Web Analytics) kullanılır.</p>
+</div></footer>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d4f85b3ae92f4b23bec7610f5724673a"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
