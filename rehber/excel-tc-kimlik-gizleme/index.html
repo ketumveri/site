@@ -45,6 +45,7 @@ table{border-collapse:collapse;width:100%;margin:18px 0;font-size:16px;backgroun
 .kartlar a{display:block;background:#fff;border:1px solid #E4E1D8;border-radius:16px;padding:22px 24px;text-decoration:none}
 .kartlar a:hover{border-color:#2C3D63}.kartlar h2{font-size:1.25rem;margin:0 0 8px}.kartlar p{color:#4A5568;font-size:16px;margin:0}
 footer{border-top:1px solid #E4E1D8}footer .ic{padding-top:28px;padding-bottom:44px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 32px;font-size:14px;color:#4A5568}footer p{margin:0;max-width:34rem}
+@media(max-width:600px){kbd{white-space:normal!important}.ornek,code{overflow-wrap:anywhere}td,th,li,p{overflow-wrap:break-word}th,td{padding:8px!important}table{font-size:14px!important}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Excel'de T.C. kimlik numarası ve kişisel veriler nasıl gizlenir?", "description": "Excel tablosundaki T.C. kimlik numarası, telefon, e-posta ve adları gizlemek için Türkçe Excel formülleri, sık yapılan hatalar ve tabloyu paylaşmadan önce kontrol listesi.", "datePublished": "2026-11-24", "dateModified": "2026-11-24", "inLanguage": "tr", "image": "https://ketum.com.tr/paylasim.png", "mainEntityOfPage": "https://ketum.com.tr/rehber/excel-tc-kimlik-gizleme/", "author": {"@type": "Organization", "name": "Ketum", "url": "https://ketum.com.tr/"}, "publisher": {"@type": "Organization", "name": "Ketum", "logo": {"@type": "ImageObject", "url": "https://ketum.com.tr/logo.png"}}}</script>
 </head>
@@ -86,7 +87,7 @@ footer{border-top:1px solid #E4E1D8}footer .ic{padding-top:28px;padding-bottom:4
 <li><b>Özgün sütunu dosyada bırakmak.</b> Formüllü sütun, özgün sütundan okur; özgün sütun silinirse formül bozulur, silinmezse gerçek veri dosyada kalır. Doğrusu: formüllü sütunu kopyalayın, <b>Giriş › Yapıştır › Değerleri Yapıştır</b> ile kendi üstüne yapıştırın, sonra özgün sütunu silin.</li>
 <li><b>Sütunu gizlemek ya da biçimle saklamak.</b> Gizlenmiş sütun, beyaz yazı ya da <code>;;;</code> hücre biçimi yalnızca görünüşü değiştirir; değer hücrede durur ve bir tıkla geri gelir.</li>
 <li><b>Başka yerleri unutmak.</b> Diğer sayfalar, özet tablolar (PivotTable), hücre notları ve açıklamaları, adlandırılmış aralıklar ve grafik kaynakları da gerçek değer taşıyabilir.</li>
-<li><b>Dosya bilgilerini unutmak.</b> Dosyayı kaydeden kişinin adı gibi bilgiler belge özelliklerinde durur. <b>Dosya › Bilgi › Sorunları Denetle › Belgeyi İncele</b> yolundaki Belge Denetçisi bunların çoğunu bulur. Microsoft'a göre Belge Denetçisi, gizlenmiş sütunlardaki şekil, grafik ve resim gibi nesneleri algılamıyor; gizli sütunları bu yüzden silmek daha güvenli.</li>
+<li><b>Dosya bilgilerini unutmak.</b> Dosyayı kaydeden kişinin adı gibi bilgiler belge özelliklerinde durur. <b>Dosya › Bilgi › Sorunları Denetle › Belgeyi İncele</b> yolundaki Belge Denetçisi bunların çoğunu bulur. Microsoft'a göre Belge Denetçisi, gizlenmiş sütunlardaki şekil, grafik ve resim gibi nesneleri algılamıyor; gizli sütunları bu yüzden silmek daha güvenli. Aynı kontrolün Word karşılığını <a href="../word-kisisel-veri-gizleme/">Word belgesinde kişisel verileri gizleme</a> yazısında anlattık.</li>
 </ol>
 
 <h2>3. Yıldızlı maskelemenin sınırı</h2>
@@ -95,7 +96,7 @@ footer{border-top:1px solid #E4E1D8}footer .ic{padding-top:28px;padding-bottom:4
 <li><b>Kişiyi hâlâ tanıtabilir.</b> Ad, ilçe ya da doğum tarihi aynı satırdaysa birkaç hane kişiyi daraltmaya yeter. Bu yüzden yıldızlı tablo da <a href="../maskeleme-anonimlestirme-farki/">anonim değildir</a>; riski azaltılmış kişisel veridir.</li>
 <li><b>Analizi bozar.</b> "Aynı müşteri kaç kez şikâyet etmiş?" sorusunu cevaplamak için aynı kişinin satırlarını tanımanız gerekir. Baş harfler (<code>A. D.</code>) farklı kişileri birleştirir, yıldızlar aynı kişiyi ayırır.</li>
 </ul>
-<p>Yapay zekâya ya da bir analiste tablo veriyorsanız daha iyi yöntem <b>tutarlı etiket</b>tir: aynı kişi her satırda <code>[KİŞİ_7]</code>, aynı T.C. her yerde <code>[TCKN_7]</code> olur. Sayılar ve tarihler olduğu gibi kalır, analiz çalışır; gelen sonuç gerekirse gerçek adlara geri çevrilir.</p>
+<p>Yapay zekâya ya da bir analiste tablo veriyorsanız daha iyi yöntem <b>tutarlı etiket</b>tir: aynı kişi her satırda <code>[KİŞİ_7]</code>, aynı T.C. her yerde <code>[TCKN_7]</code> olur. Sayılar ve tarihler olduğu gibi kalır, analiz çalışır; gelen sonuç gerekirse gerçek adlara geri çevrilir. Tabloyu bir yapay zekâ aracına vermeden önce <a href="../yapay-zekaya-kisisel-veri/">7 adımlık kontrol listesine</a> de bakın.</p>
 
 <h2>Paylaşmadan önce kontrol listesi</h2>
 <ol>
@@ -108,6 +109,13 @@ footer{border-top:1px solid #E4E1D8}footer .ic{padding-top:28px;padding-bottom:4
 </ol>
 <div class="cagri"><div><b>Ketum Masaüstü</b><br><span style="color:#4A5568;font-size:16px">Word, Excel ve PDF belgelerindeki kişisel verileri bilgisayarınızda, internete bağlanmadan maskeleyin.</span></div><a class="btn" href="../../indir/">İndir ve dene</a></div>
 
+<h2>İlgili yazılar</h2>
+<ul>
+<li><a href="../../rehber/word-kisisel-veri-gizleme/">Word belgesindeki kişisel veriler nasıl gizlenir? Paylaşmadan önce 6 kontrol</a></li>
+<li><a href="../../rehber/yapay-zekaya-kisisel-veri/">Yapay zekâya müşteri ya da müvekkil verisi yapıştırmadan önce: KVKK ne diyor?</a></li>
+<li><a href="../../rehber/maskeleme-anonimlestirme-farki/">Maskeleme, anonimleştirme ve takma ad: farkları ne?</a></li>
+</ul>
+
 <h2>Kaynaklar</h2>
 <ul class="kaynak">
 <li>Microsoft Destek, <a href="https://support.microsoft.com/tr-tr/Excel/text-functions-reference" rel="noopener">Metin işlevleri (başvuru)</a></li>
@@ -118,6 +126,7 @@ footer{border-top:1px solid #E4E1D8}footer .ic{padding-top:28px;padding-bottom:4
 </main>
 <footer><div class="ic">
 <span>Ketum · <a href="mailto:ketumveri@hotmail.com">ketumveri@hotmail.com</a></span>
+<nav aria-label="Alt bağlantılar" style="display:flex;flex-wrap:wrap;gap:6px 20px;flex-basis:100%"><a href="../../belge-arama/">Belgelerimde ara</a><a href="../../hukuk/">Avukatlar için</a><a href="../../rehber/">Rehber</a><a href="../../sss/">Sık sorulan sorular</a><a href="../../kilavuz/">Kullanım kılavuzu</a><a href="../../surumler/">Sürüm notları</a><a href="../../indir/">İndir</a></nav>
 <p>Rehber yazıları genel bilgilendirme amaçlıdır, hukuki görüş değildir. Bu web sitesinde çerez kullanmayan ve sizi tanımlamayan bir ziyaret istatistiği aracı (Cloudflare Web Analytics) kullanılır.</p>
 </div></footer>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d4f85b3ae92f4b23bec7610f5724673a"}'></script><!-- End Cloudflare Web Analytics -->
