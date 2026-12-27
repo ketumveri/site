@@ -56,7 +56,7 @@ kbd{font-family:Consolas,'Cascadia Mono',monospace;font-size:.85em;background:#f
 .ipucu{border-left:4px solid #E9A23B;background:#FFF8EA;padding:12px 16px;border-radius:0 10px 10px 0;margin:18px 0}
 @media(max-width:600px){kbd{white-space:normal!important}.ornek,code{overflow-wrap:anywhere}td,th,li,p{overflow-wrap:break-word}th,td{padding:8px!important}table{font-size:14px!important}}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Ketum kullanım kılavuzu", "description": "Ketum Masaüstü adım adım: belgeyi maskeleme, kontrol, yapay zekâya gönderme, cevabı geri çevirme, Ctrl+Alt+K, Ctrl+Alt+J ve Ctrl+Alt+B kısayolları, Bilge ile belgelerde arama, listeler, işlem geçmişi ve yedek.", "inLanguage": "tr", "dateModified": "2026-12-20", "url": "https://ketum.com.tr/kilavuz/", "about": {"@type": "SoftwareApplication", "name": "Ketum Masaüstü", "softwareVersion": "0.11.0", "operatingSystem": "Windows 10, Windows 11"}, "publisher": {"@type": "Organization", "name": "Ketum", "url": "https://ketum.com.tr/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Ketum kullanım kılavuzu", "description": "Ketum Masaüstü adım adım: belgeyi maskeleme, kontrol, yapay zekâya gönderme, cevabı geri çevirme, Ctrl+Alt+K, Ctrl+Alt+J ve Ctrl+Alt+B kısayolları, Bilge ile belgelerde arama, listeler, işlem geçmişi ve yedek.", "inLanguage": "tr", "dateModified": "2026-12-20", "url": "https://ketum.com.tr/kilavuz/", "about": {"@type": "SoftwareApplication", "name": "Ketum Masaüstü", "softwareVersion": "0.13.0", "operatingSystem": "Windows 10, Windows 11"}, "publisher": {"@type": "Organization", "name": "Ketum", "url": "https://ketum.com.tr/"}}</script>
 </head>
 <body>
 <header class="ust"><div class="ic">
@@ -67,7 +67,7 @@ kbd{font-family:Consolas,'Cascadia Mono',monospace;font-size:.85em;background:#f
 <article class="yazi">
 <p class="yol"><a href="../">Ketum</a> › Kullanım kılavuzu</p>
 <h1>Kullanım kılavuzu</h1>
-<p class="ozet">Ketum Masaüstü 0.11 için adım adım: belgeyi maskeleyin, yapay zekâya gönderin, cevabı gerçek adlara geri çevirin.</p>
+<p class="ozet">Ketum Masaüstü 0.13 için adım adım: belgeyi maskeleyin, yapay zekâya gönderin, cevabı gerçek adlara geri çevirin.</p>
 <div class="icindekiler"><b>İçindekiler</b><ul><li><a href="#kurulum">Kurulum ve lisans</a></li><li><a href="#belge">1. Belgeyi açın</a></li><li><a href="#kontrol">2. Kontrol edin ve paylaşın</a></li><li><a href="#geri">3. Cevabı geri çevirin</a></li><li><a href="#kisayol">Kısayollar: pencereyi açmadan</a></li><li><a href="#arama">Belgelerimde ara (Bilge)</a></li><li><a href="#listeler">Listelerim ve öğrenme</a></li><li><a href="#gecmis">İşlem geçmişi</a></li><li><a href="#ayarlar">Saklama, yedek ve diğer ayarlar</a></li><li><a href="#dikkat">Dikkat edilecekler</a></li></ul></div>
 <h2 id="kurulum">Kurulum ve lisans</h2>
 <ol>
@@ -122,6 +122,17 @@ kbd{font-family:Consolas,'Cascadia Mono',monospace;font-size:.85em;background:#f
 <li><b>Windows açılınca Ketum'u arka planda başlat</b>.</li>
 <li>İsteğe bağlı: <b>Seçili metnin yerine maskeli hâlini yaz</b>. Word ya da e-posta gibi yazılabilen yerlerde seçili metin olduğu yerde maskeli hâliyle değişir.</li>
 </ul>
+<h2 id="nobetci">Nöbetçi: yapay zekâya geçince hatırlatma</h2>
+<p>Kişisel veri içeren bir metni kopyalayıp ChatGPT, Claude, Gemini ya da Copilot gibi bir yapay zekâya geçtiğinizde küçük bir kutu çıkar:</p>
+<ul>
+<li><kbd>Gizle</kbd>: panodaki metnin yerine maskeli hâli geçer, <kbd>Ctrl+V</kbd> ile yapıştırırsınız.</li>
+<li><kbd>Böyle kalsın</kbd>: o metin için o yapay zekâda 10 dakika boyunca bir daha sorulmaz.</li>
+<li><b>✕</b>: kutuyu yalnızca o an için kapatır.</li>
+</ul>
+<p>Etiketli cevabı kopyaladığınızda Ketum bu kez geri açmayı önerir. Nöbetçi, Ketum açıkken ya da saatin yanındaki simgede beklerken çalışır; <b>Ayarlar</b>'dan kapatılabilir.</p>
+<div class="ipucu"><b>Neyi görmez:</b> sohbete dosya olarak eklediğiniz ya da sürüklediğiniz belgeleri. Bir belgeyi göndermeden önce Ketum'da maskeleyip maskeli hâlini kaydedin.</div>
+<h3 id="gonder">Belgeye sağ tık → Gönder → Ketum</h3>
+<p>Klasörde belgeye sağ tıklayıp <b>Gönder → Ketum</b> deyin; belge Ketum'da açılıp maskelenir. Windows 11'de önce <b>Daha fazla seçenek göster</b>'e tıklamanız gerekebilir. Yapay zekâdan dönen etiketli dosyayı aynı yoldan verirseniz Ketum onu maskelemez, gerçek değerlere çevirir.</p>
 <h2 id="arama">Belgelerimde ara (Bilge)</h2>
 <p>Ketum 0.11 ile gelen deneysel özellik: seçtiğiniz klasörlerdeki belgelerde Türkçe sorarak arama. Arama, TÜBİTAK BİLGEM'in Bilge-embedding-1B modelinden türetilen Ketum Arama Modeli ile bilgisayarınızda yapılır; internete bağlanmaz. Üst menüdeki <kbd>Belge ara</kbd> düğmesiyle açılır.</p>
 <h3>İlk kurulum</h3>
@@ -168,7 +179,7 @@ kbd{font-family:Consolas,'Cascadia Mono',monospace;font-size:.85em;background:#f
 <li>Maskeleme anonimleştirme değildir. Maskeli metin "riski azaltılmış kişisel veri" olarak değerlendirilmelidir.</li>
 </ul>
 <p>Sorunuz mu var? <a href="../sss/">Sık sorulan sorular</a>'a bakın ya da <a href="mailto:ketumveri@hotmail.com">ketumveri@hotmail.com</a> adresine yazın.</p>
-<p style="font-size:14px;color:#6B7280">Görsellerdeki bütün ad, numara ve adresler uydurmadır. Son güncelleme: 8 Aralık 2026 · <a href="../surumler/">Sürüm notları</a></p>
+<p style="font-size:14px;color:#6B7280">Görsellerdeki bütün ad, numara ve adresler uydurmadır. Son güncelleme: 27 Aralık 2026 · <a href="../surumler/">Sürüm notları</a></p>
 <div class="cagri"><div><b>Ketum Masaüstü</b><br><span style="color:#4A5568;font-size:16px">Windows 10 ve 11 · internete bağlanmaz</span></div><a class="btn" href="../indir/">İndir</a></div>
 </article>
 </main>
